@@ -49,7 +49,7 @@
 
         @media only screen and (orientation: portrait) {
             body{ background:black; background-image: url( 'img/mobile.jpg' ); background-repeat: repeat; }
-            #songsList{height:auto; overflow:hidden; background:transparent; }
+            #songsList{height:40vw; max-height:40vw; overflow:hidden; overflow-y:scroll; background:transparent; }
             #songsList li{line-height:25pt; background:#999999; margin-bottom:2pt;}
             #screen iframe{width:100%; height:30vh; background:black;}
             /*
@@ -60,7 +60,7 @@
         }
         @media only screen and (orientation: landscape) {
             body{ background:black; background-image: url( 'img/desktop.jpg' ); background-repeat: repeat; }
-            #songsList{height:auto; overflow:hidden; background:transparent;}
+            #songsList{height:30vw; max-height:30vw; overflow:hidden; overflow-y:scroll; background:transparent;}
             #songsList li{line-height:25pt; background:#999999; margin-bottom:2pt;}
             #screen iframe{width:100%; height:50vh; background:black;}
             #main{ margin-left:var(--lm); }
@@ -118,18 +118,11 @@
                 <br>
                 <ul id="songsList">
                     <ul id="songsList">
-                        <li class="songs" title="Blockbuster - Coke Studio Pakistan_Faris Shafi x Umair Butt x Gharwi Group_Punjabi_Dance_v_-urTPhh7gNk?start=&end=">&#x23f5; Blockbuster - Coke Studio Pakistan</li>
-                        <li class="songs" title="Uddi Ja - Coke Studio Pakistan_Mohsin Abbas Haider_Punjabi_Spiritual_v_-Nbm1vFsr7Q?start=&end=">&#x23f5; Uddi Ja - Coke Studio Pakistan</li>
-                        <li class="songs" title="Tu Jhoom - Coke Studio Pakistan_Naseebo Lal x Abida Parveen_Punjabi_Motivational_v_7D4vNcK6D38?start=&end=">&#x23f5; Tu Jhoom - Coke Studio Pakistan</li>
-                        <li class="songs" title="Jind Mahiya - Coke Studio Pakistan_Shuja Haider_Punjabi_Romantic_v_bUOArq33ImM?start=&end=">&#x23f5; Jind Mahiya - Coke Studio Pakistan</li>
-                        <li class="songs" title="Ki Banu Duniya Da - Coke Studio India_Gurdas Maan feat. Diljit Dosanjh & Jatinder Shah_Punjabi_Folk_v_pjQyBF2gwjQ?start=&end=">&#x23f5; Ki Banu Duniya Da - Coke Studio India</li>
-                        <li class="songs" title="Peer Manaawan Challiyaan - Coke Studio India_Salim-Sulaiman Feat. Sukhwinder Singh_Punjabi_Patriotic_v_9DsNO90JhAk?start=&end=">&#x23f5; Peer Manaawan Challiyaan - Coke Studio India</li>
-                        <li class="songs" title="Malhar Jam - Coke Studio India_Agam_Hindi_Joyful_v_grHr39Ej7P8?start=&end=">&#x23f5; Malhar Jam - Coke Studio India</li>
-                        <li class="songs" title="Chaudhary - Coke Studio India_Amit Trivedi feat Mame Khan_Marwari_Romantic_v_dPuvXj71KLo?start=&end=">&#x23f5; Chaudhary - Coke Studio India</li>
-                        <li class="songs" title="Vari Jaun - Coke Studio India_Hitesh Sonik feat Moora Lala & Suman Sridhar_Marwari_Folk_v_5zYkNTj2dRg?start=&end=176">&#x23f5; Vari Jaun - Coke Studio India</li>
-                        <li class="songs" title="Daanah Pah Daanah - Coke Studio Pakistan_Akhtar Chanal Zahri & Komal Rizvi_Balochi_Patriotic_v_u3F7kcLrGvA?start=&end=">&#x23f5; Daanah Pah Daanah - Coke Studio Pakistan</li>
-                        <li class="songs" title="Dildar Sadqay - Coke Studio Pakistan_Jawad Ahmad & Elizabeth Rai_Punjabi_Romantic_v_pah-EYw04DY?start=&end=">&#x23f5; Dildar Sadqay - Coke Studio Pakistan</li>
-                        <li class="songs" title="Bol Hu - Nescafe Basement_Soch the Band ft. Hadiya Hashmi_Hindi_Motivational_v_KmErtNSs5ak?start=&end=">&#x23f5; Bol Hu - Nescafe Basement</li>
+                        <li class="songs" title="Blockbuster - Coke Studio Pakistan|Faris Shafi x Umair Butt x Gharwi Group|Punjabi|Dance|v|-urTPhh7gNk?start=&end=">&#x23f5; Blockbuster - Coke Studio Pakistan</li>
+                        <li class="songs" title="Aaj Hamare Greh Basant|Bhai Kuldeep Singh Ji|Punjabi|Gurbani|a|bkDtEIGpDK0?start=&end=">&#x23f5; Aaj Hamare Greh Basant</li>
+                        <li class="songs" title="Amrit Bani Har Har Teri|Bhai Joginder Singh Riar|Punjabi|Gurbani|a|IQz0CXGVn-I?start=&end=">&#x23f5; Amrit Bani Har Har Teri</li>
+
+
 
                     </ul>
             </div>
@@ -152,7 +145,7 @@
         $(".songs").on("click",function(e){
             $(".songs").css({"background":"#999999"}); 
             $(this).css({"background":"gainsboro"}); 
-            let parts = $(this).attr("title").split("_"); 
+            let parts = $(this).attr("title").split("|"); 
 
             let firstPart = "https://www.youtube.com/embed/"; 
             let lastPart = "rel=0&color=red&modestbranding=1&wmode=transparent&autoplay=1&mute=0&playsinline=1&loop=0&disablekb=0&controls=1";
