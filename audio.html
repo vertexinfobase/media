@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Bookmarks</title>
+		<style>
+			* {
+				outline:none; 
+				margin:0; 
+				padding:0; 
+				border:0; 
+				border-radius:0; 
+				list-style:none; 
+				text-decoration:none; 
+				-webkit-tap-highlight-color: transparent; 
+				font-size:1rem; 
+				font-family: Candara, Calibri, Segoe, "Segoe UI", Optima, Arial, sans-serif; 
+			}
+		</style>
+		<script src="https://www.youtube.com/iframe_api"></script>
+		<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+	</head>
+   
+	<body>
+		<div id="player"></div>
+	</body>
+	<script>
+		 let player;
+		function onYouTubePlayerAPIReady() {
+			player = new YT.Player('player', {
+				height: '360',
+				width: '640',
+				videoId: '-Nbm1vFsr7Q', // Replace with your YouTube video ID
+				events: {
+					'onReady': onPlayerReady,
+					'onStateChange': onPlayerStateChange
+				}
+			});
+		}
+		
+		function onPlayerReady(event) {
+			// Example: event.target.playVideo();
+		}
+		
+		function onPlayerStateChange(event) {
+			if (event.data === YT.PlayerState.ENDED) {
+				// Video has ended, perform desired actions here
+				console.log('YouTube video ended!');
+				// Example: Load next video, display a message, etc.
+			}
+		}
+	</script>
+</html>
