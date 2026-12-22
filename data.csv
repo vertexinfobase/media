@@ -1,0 +1,1011 @@
+AppName,Platform,Type,Category,Keywords,URL
+0 AD,W-M-L,N,MC,Game-Strategy-Simulate-Collaborate,https://play0ad.com
+7-Zip,W-M-L,N,MC,Archive-Compression-Compress-Encrypt,https://7-zip.org
+a-Shell,I,N,SS,Terminal-iOS-Author-Automate,https://github.io
+Aard 2,A,N,OD,Dictionary-OfflineKnowledge-Search-Filter,https://github.com
+About MX Linux,L,B,SS,System-Diagnostics-Monitor-Search,
+About Xfce,L,B,SS,System-Diagnostics-Monitor-Search,
+ACE-Step,W-A-I-M-L,O,MC,Music-Audio-Generate-Export,https://huggingface.co
+Acode,A,N,MC,Code-Development-Author-Edit,https://acode.app
+Acrylic DNS Proxy,W,P,SS,DNS-Networking-Filter-Monitor,https://altervista.org
+Actual Budget,W-A-I-M-L,S,OD,Budget-Finance-Log-Calculate,https://actualbudget.org/
+addyio,W-A-I-M-L,S,CT,Alias-Privacy-Message-Filter,https://addy.io
+Adobe Podcast Enhance,W-A-I-M-L,O,MC,Audio-Production-Edit-Clean,https://podcast.adobe.com/en/enhance
+Adoptium Temurin JDK,W-M-L,P,MC,Java-Programming-Simulate-Deploy,https://adoptium.net
+AdventureLog,W-A-I-M-L,S,OD,Trip-Travel-Log-Schedule,https://github.com
+Airbnb,W-A-I-M-L,C,CT,Stay-Hospitality-Book-Pay,https://airbnb.com
+AltStore,I,N,SS,IPA-PackageManager-Deploy-Authenticate,https://altstore.io
+Amazon,W-A-I-M-L,C,CT,Product-Ecommerce-Shop-Pay,https://amazon.in
+Android SDK Platform-Tools,W-M-L,P,SS,Android-DeviceDebug-Integrate-Deploy,https://android.com
+Anki Desktop,W-M-L,P,OD,Flashcard-Education-Schedule-Sync,https://ankiweb.net
+AnkiDroid Flashcards,A,N,OD,Flashcard-Education-Schedule-Sync,https://ankidroid.org
+AnkiWeb,W-A-I-M-L,C,OD,Flashcard-Education-Schedule-Sync,https://ankiweb.net
+Annas Archive,W-A-I-M-L,O,OD,Book-ShadowLibrary-Search-Export,https://annas-archive.org
+AnswerThePublic,W-A-I-M-L,O,OD,Query-SEO-Search-Visualize,https://answerthepublic.com
+Antares SQL,W-M-L,P,OD,Database-SQL-Filter-Visualize,https://antares-sql.app
+Anytype,W-A-I-M-L,N,OD,Note-KnowledgeBase-Author-Sync,https://anytype.io
+Apache Superset,W-A-I-M-L,S,OD,Dashboard-BusinessIntelligence-Visualize-Filter,https://superset.apache.org/
+App Manager,A,N,SS,Package-System-Monitor-Clean,https://github.io
+AppArmor,L,B,SS,Policy-Security-Isolate-Authenticate,
+apparmor-profiles,L,N,SS,Policy-Security-Isolate-Filter,https://gitlab.com
+apparmor-utils,L,N,SS,Policy-Security-Audit-Configure,https://gitlab.com
+Apple Configurator,I-M,N,SS,Profile-MDM-Deploy-Automate,https://apple.com
+Apple Devices,W,N,SS,Backup-iOS-Backup-Deploy,https://microsoft.com
+Appwrite,W-M-L,S,SS,Backend-Cloud-Authenticate-Deploy,https://appwrite.io/
+Ardour,W-M-L,N,MC,DAW-Audio-Record-Edit,https://ardour.org
+Argos Translate,W-M-L,N,MC,Text-Translation-Convert-Export,https://argosopentech.com
+Aria2App,A,N,CI,Download-Aria2-Upload-Monitor,https://github.com
+AriaNg,W-A-I-M-L,L,CI,Download-Aria2-Upload-Monitor,https://mayswind.net
+Audacity,W-M-L,P,MC,Waveform-Audio-Record-Edit,https://audacityteam.org
+AudioMass,W-A-I-M-L,L,MC,Waveform-Audio-Edit-Trim,https://audiomass.co/
+Auto Tab Discard,W-M-L,L,SS,Tab-Browser-Clean-Automate,https://webextension.org
+AutoHotkey,W,P,SS,Shortcut-Automation-Automate-Simulate,https://autohotkey.com
+AutoKey,L,N,MC,Snippet-TextExpansion-Author-Automate,https://github.com
+Autoruns,W,P,SS,Startup-Diagnostics-Monitor-Filter,https://microsoft.com
+Autotagger,A,N,OD,Metadata-Audio-Tag-Edit,https://github.com
+Aves Libre,A,N,OD,Photo-Gallery-Group-Filter,https://github.com
+Ayurwiki,W-A-I-M-L,O,OD,Herb-Ayurveda-Search-Filter,https://ayurwiki.org/
+Backrest,W-M-L,S,SS,Snapshot-Backup-Backup-Schedule,https://garethgeorge.github.io/backrest/
+Beautiful Soup,W-M-L,N,CI,HTML-Webscraping-Scrape-Filter,https://crummy.com
+beehiiv,W-A-I-M-L,C,CT,Newsletter-Publishing-Author-Publish,https://beehiiv.com
+BentoPDF,W-A-I-M-L,L,MC,PDF-Documents-Edit-Merge,https://bentopdf.com
+Betterbird,W-M-L,P,CT,Email-Messaging-Message-Filter,https://betterbird.eu
+BeWelcome,W-A-I-M-L,C,CT,Hospitality-Travel-Message-Book,https://www.bewelcome.org/
+BHIM,A-I,N,CT,Payment-UPI-Pay-Authenticate,https://bhimupi.org.in
+Bionic C Library,A,B,SS,Library-Android-Integrate-Simulate,
+Bitwarden,W-A-I-M-L,C,SS,Password-Security-Encrypt-Authenticate,https://bitwarden.com
+BlackHole,M,N,SS,Audio-Routing-Integrate-Broadcast,https://existential.audio
+Blackmagic Camera,A-I,N,CI,Video-Filmmaking-Record-Format,https://blackmagicdesign.com
+BleachBit,W-L,P,SS,Storage-Cleaner-Clean-Monitor,https://bleachbit.org
+Blender,W-M-L,P,MC,Mesh-3D-Draw-Simulate,https://blender.org
+Blinkit,A-I,N,CT,Grocery-QuickCommerce-Shop-Pay,https://blinkit.com
+Bluesky,W-A-I-M-L,C,CT,Post-Socialmedia-Publish-Subscribe,https://bsky.app
+Bonfire,W-A-I-M-L,S,CT,Community-Fediverse-Collaborate-Publish,https://bonfirenetworks.org/
+Brave,W-A-I-M-L,N,OD,Webpage-Browser-Search-Encrypt,https://brave.com
+Breezy Weather,A,N,OD,Forecast-Weather-Visualize-Track,https://github.com
+Briar,W-A-M-L,N,CT,Message-Privacy-Message-Sync,https://briarproject.org
+Briar Desktop,W-M-L,N,CT,Message-Privacy-Message-Sync,https://briarproject.org
+BRouter-Web,W-A-I-M-L,O,OD,Route-Cycling-Calculate-Export,https://brouter.damsy.net/latest/
+Bruno,W-M-L,N,SS,API-Development-Simulate-Integrate,https://usebruno.com
+BSNL Selfcare,A-I,N,CT,Recharge-Telecom-Pay-Track,https://bsnl.co.in
+BTCPay Server,W-A-I-M-L,S,CT,Bitcoin-Cryptocurrency-Pay-Integrate,https://btcpayserver.org
+btop4win,W,P,SS,Process-Diagnostics-Monitor-Visualize,https://github.com
+Buffer,W-A-I-M-L,C,CT,Post-Socialmedia-Schedule-Publish,https://buffer.com
+Built-in About Phone Settings,A,B,SS,Hardware-Diagnostics-Monitor-Search,
+Built-in About This Mac,M,B,SS,System-Diagnostics-Monitor-Search,
+Built-in Accessibility Keyboard,M,B,MC,Keyboard-Accessibility-Author-Customize,
+Built-in Accessibility Magnification,A,B,OD,Screen-Accessibility-Visualize-Customize,
+Built-in Accessibility Settings,I,B,OD,Screen-Accessibility-Visualize-Customize,
+Built-in Accessory Security,M,B,SS,Port-Security-Encrypt-Filter,
+Built-in Activity Monitor,M,B,SS,Process-Diagnostics-Monitor-Clean,
+Built-in Android Kernel and APEX Modules,A,B,SS,Kernel-OS-Integrate-Deploy,
+Built-in Android User Isolation,A,B,SS,Directory-Security-Isolate-Encrypt,
+Built-in App Auto-Launch,A,B,SS,Startup-System-Automate-Filter,
+Built-in App Installer,W,B,SS,MSIX-PackageManager-Deploy-Authenticate,
+Built-in App Library,I,B,OD,Launcher-Productivity-Search-Group,
+Built-in App Manager,A,B,SS,Application-System-Monitor-Clean,
+Built-in App Store,I,B,OD,App-PackageManager-Search-Deploy,
+Built-in AppKit NSPanel,M,B,MC,Window-macOS-Draw-Format,
+Built-in Audio Units AUv3,I-M,B,MC,Plugin-Audio-Edit-Integrate,
+Built-in Authorization Services,M,B,SS,Passkey-Security-Authenticate-Encrypt,
+Built-in Battery Settings,I,B,SS,Battery-Diagnostics-Monitor-Calculate,
+Built-in BiometricPrompt and Credential Manager,A,B,SS,Passkey-Security-Authenticate-Encrypt,
+Built-in Books,I-M,B,OD,Ebook-Reading-Search-Bookmark,
+Built-in Boot Configuration bcdedit,W,B,SS,Bootloader-Firmware-Deploy-Customize,
+Built-in Browser Memory Saver,W-A-I-M-L,B,SS,Tab-Browser-Clean-Automate,
+Built-in Calculator,I-M,B,MC,Expression-Mathematics-Calculate-Convert,
+Built-in Calendar,I-M,B,OD,Event-Scheduling-Schedule-Sync,
+Built-in Certificate Trust Settings,I,B,SS,Certificate-TLS-Authenticate-Encrypt,
+Built-in Clipboard CLI,W,B,MC,Clipboard-Automation-Export-Integrate,
+Built-in Clock,A,B,OD,Alarm-TimeTracking-Schedule-Track,
+Built-in codesign and spctl,M,B,SS,Certificate-Security-Authenticate-Encrypt,
+Built-in Contacts,A,B,OD,Contact-AddressBook-Group-Sync,
+Built-in Contacts My Info Card,A,B,OD,Profile-AddressBook-Author-Export,
+Built-in CoreAudio,I-M,B,SS,Audio-OS-Integrate-Broadcast,
+Built-in Date and Time Settings,A,B,SS,Clock-System-Schedule-Sync,
+Built-in Default Apps Settings,A,B,SS,Handler-System-Assign-Filter,
+Built-in Default Browser and Mail Settings,M,B,SS,Handler-System-Assign-Filter,
+Built-in Developer Options,A,B,SS,Animation-Debugging-Simulate-Monitor,
+Built-in Device Care,A,B,SS,Memory-Optimization-Clean-Monitor,
+Built-in Dictionary Look Up,I-M,B,OD,Word-Dictionary-Search-Filter,
+Built-in Digital Wellbeing,A,B,OD,ScreenTime-Health-Track-Schedule,
+Built-in Disc Image Burner,W,B,SS,ISO-OpticalDisc-Export-Deploy,
+Built-in Disk Management,W,B,SS,Partition-Storage-Format-Clean,
+Built-in Disk Utility,M,B,SS,Disk-FileSystem-Format-Clean,
+Built-in Edge Sleeping Tabs,W-M-L,B,SS,Tab-Browser-Clean-Automate,
+Built-in Face ID and Passcode,I,B,SS,Lockscreen-Security-Authenticate-Encrypt,
+Built-in Fastboot and Recovery Mode,A,B,SS,Bootloader-Firmware-Deploy-Backup,
+Built-in File Explorer,W,B,OD,File-Storage-Group-Search,
+Built-in Files,I,B,OD,File-Storage-Group-Sync,
+Built-in Files USB OTG,A,B,OD,File-Storage-Group-Export,
+Built-in Finder,M,B,OD,File-Storage-Group-Search,
+Built-in Finder Local Backup,M,B,SS,Backup-iOS-Backup-Encrypt,
+Built-in Gatekeeper and Sandbox,M,B,SS,Policy-Security-Authenticate-Filter,
+Built-in Google Play System Auto-Updates,A,B,SS,Component-Security-Sync-Deploy,
+Built-in hdiutil,M,B,MC,DMG-DiskImage-Convert-Compress,
+Built-in Health Medications,I,B,OD,Medication-Health-Schedule-Log,
+Built-in Home Screen Widgets,A,B,OD,Widget-Launcher-Group-Customize,
+Built-in Indic Keyboards,I,B,MC,Script-IndicTyping-Author-Convert,
+Built-in Installer App,M,B,SS,PKG-PackageManager-Deploy-Authenticate,
+Built-in IOKit Framework,I-M,B,SS,Hardware-OS-Integrate-Monitor,
+Built-in iOS Kernel and DriverKit,I-M,B,SS,Kernel-OS-Integrate-Monitor,
+Built-in iOS Keyboard,I,B,MC,Keyboard-Input-Author-Customize,
+Built-in iOS Sandbox and Lockdown Mode,I,B,SS,Policy-Security-Isolate-Authenticate,
+Built-in iPhone Storage,I,B,SS,Disk-Storage-Monitor-Clean,
+Built-in Keychain and security CLI,M,B,SS,Certificate-TLS-Authenticate-Encrypt,
+Built-in Language and Region Settings,I,B,SS,Keyboard-Localization-Format-Customize,
+Built-in Languages and Input Settings,A,B,SS,Keyboard-Localization-Format-Customize,
+Built-in launchd,M,B,SS,Daemon-Automation-Schedule-Automate,
+Built-in Launchpad,M,B,OD,Launcher-Productivity-Search-Group,
+Built-in Live Text,I-M,B,CI,OCR-Image-Scrape-Convert,
+Built-in Local Users and Groups,W,B,SS,Profile-Security-Isolate-Authenticate,
+Built-in LocalAuthentication,I-M,B,SS,Passkey-Security-Authenticate-Encrypt,
+Built-in Lock Screen and Loginwindow,M,B,SS,Lockscreen-Security-Authenticate-Encrypt,
+Built-in Lock Screen Settings,A,B,SS,Lockscreen-Security-Authenticate-Customize,
+Built-in Login Items and Extensions,M,B,SS,Startup-System-Automate-Filter,
+Built-in macOS DriverKit and Kexts,M,B,SS,Kernel-OS-Integrate-Monitor,
+Built-in macOS Recovery,M,B,SS,System-Recovery-Clean-Deploy,
+Built-in macOS Time Service,M,B,SS,Clock-System-Schedule-Sync,
+Built-in Magnifier,W,B,OD,Screen-Accessibility-Visualize-Customize,
+Built-in Mail,I,B,CT,Email-Messaging-Message-Filter,
+Built-in Microsoft Defender Offline,W,B,SS,Malware-Antivirus-Scan-Clean,
+Built-in Multiple Users Settings,A,B,SS,Profile-Security-Isolate-Authenticate,
+Built-in Network and Internet Settings,A,B,SS,Connection-Networking-Monitor-Integrate,
+Built-in Network Troubleshooter,W,B,SS,Connection-Networking-Monitor-Clean,
+Built-in Notes,I-M,B,MC,Note-Writing-Author-Group,
+Built-in On-Screen Keyboard,W,B,MC,Keyboard-Accessibility-Author-Customize,
+Built-in Package Installer,A,B,SS,APK-PackageManager-Deploy-Authenticate,
+Built-in Packet Filter pf,M,B,SS,Firewall-Security-Monitor-Filter,
+Built-in pbcopy and pbpaste,M,B,MC,Clipboard-Automation-Export-Integrate,
+Built-in Per-User TEMP ACL,W,B,SS,Directory-Security-Isolate-Encrypt,
+Built-in Per-User TEMP Dir,M,B,SS,Directory-Security-Isolate-Encrypt,
+Built-in Personal Dictionary,A,B,MC,Shortcut-Input-Author-Automate,
+Built-in Photos,I-M,B,OD,Photo-Gallery-Group-Edit,
+Built-in Preview,M,B,MC,PDF-Documents-Edit-Convert,
+Built-in Private DNS,A,B,SS,DNS-Networking-Encrypt-Filter,
+Built-in QuickTime Player,M,B,CI,Video-ScreenCapture-Record-Export,
+Built-in RAW DNG,A,B,CI,RAW-Photography-Record-Export,
+Built-in Recovery and DFU Mode,I,B,SS,Bootloader-Firmware-Deploy-Backup,
+Built-in Recovery Mode Sideload,A,B,SS,Package-Firmware-Deploy-Upload,
+Built-in Reminders,I-M,B,OD,Task-Productivity-Schedule-Track,
+Built-in Safari Tab Unloading,I-M,B,SS,Tab-Browser-Clean-Automate,
+Built-in Safari Web Apps,I-M,B,SS,PWA-Browser-Deploy-Group,
+Built-in Screen Recorder,A,B,CI,Video-ScreenCapture-Record-Export,
+Built-in Screen Recording,I-M,B,CI,Video-ScreenCapture-Record-Export,
+Built-in Screen Time,I,B,OD,ScreenTime-Health-Track-Schedule,
+Built-in ScreenCaptureKit,M,B,CI,Video-ScreenCapture-Record-Broadcast,
+Built-in Screenshot and Markup Tool,A,B,CI,Screenshot-Image-Record-Edit,
+Built-in SELinux Enforcing,A,B,SS,Policy-Security-Authenticate-Monitor,
+Built-in Settings,A,B,SS,Configuration-System-Customize-Monitor,
+Built-in SetupAPI and CfgMgr32,W,B,SS,Device-Windows-Monitor-Integrate,
+Built-in Shortcuts,I,B,SS,Workflow-Automation-Automate-Integrate,
+Built-in Sign-in Options,W,B,SS,Lockscreen-Security-Authenticate-Encrypt,
+Built-in Signed System Volume,I-M,B,SS,Kernel-OS-Authenticate-Monitor,
+Built-in signtool and certutil,W,B,SS,Certificate-Security-Authenticate-Encrypt,
+Built-in SMB File Sharing,W,B,CT,Share-SMB-Sync-Upload,
+Built-in Software Update,I-M,B,SS,Firmware-OS-Sync-Deploy,
+Built-in Split-Screen Window Controls,A,B,OD,Window-Multitasking-Group-Format,
+Built-in Spotlight,I,B,OD,Query-System-Search-Filter,
+Built-in Stage Manager,I,B,OD,Window-Multitasking-Group-Format,
+Built-in Startup Disk,M,B,SS,Bootloader-Firmware-Deploy-Customize,
+Built-in Stickies,M,B,MC,Note-Writing-Author-Group,
+Built-in Sticky Notes,W,B,MC,Note-Writing-Author-Group,
+Built-in Storage Format USB,A,B,SS,Drive-FileSystem-Format-Clean,
+Built-in Storage Settings,A,B,SS,Disk-Storage-Monitor-Clean,
+Built-in System Information,M,B,SS,Hardware-Diagnostics-Monitor-Export,
+Built-in System Restore,W,B,SS,Snapshot-Backup-Backup-Deploy,
+Built-in System Settings,M,B,SS,Configuration-System-Customize-Monitor,
+Built-in System Update,A,B,SS,Firmware-OS-Sync-Deploy,
+Built-in Task Manager,W,B,SS,Process-Diagnostics-Monitor-Clean,
+Built-in Task Scheduler,W,B,SS,Task-Automation-Schedule-Automate,
+Built-in Terminal,M,B,SS,Terminal-macOS-Author-Automate,
+Built-in Text Replacement,I-M,B,MC,Shortcut-Input-Author-Automate,
+Built-in Time and Language Settings,W,B,SS,Keyboard-Localization-Format-Customize,
+Built-in Time Machine,M,B,SS,Snapshot-Backup-Backup-Schedule,
+Built-in USB Preferences,A,B,SS,Port-Security-Encrypt-Filter,
+Built-in User Account Control,W,B,SS,Privilege-Security-Authenticate-Monitor,
+Built-in Users and Groups Settings,M,B,SS,Profile-Security-Isolate-Authenticate,
+Built-in Visual Effects Settings,W,B,SS,Animation-Customization-Customize-Monitor,
+Built-in Voice Memos,I-M,B,CI,Audio-Recording-Record-Export,
+Built-in WASAPI,W,B,SS,Audio-OS-Integrate-Broadcast,
+Built-in Wi-Fi and Network Settings,I,B,SS,Connection-Networking-Monitor-Integrate,
+Built-in Win32 AppBar API,W,B,OD,Window-Windows-Group-Format,
+Built-in Windows Defender Application Control,W,B,SS,Policy-Security-Authenticate-Filter,
+Built-in Windows Defender Firewall,W,B,SS,Firewall-Security-Monitor-Filter,
+Built-in Windows Recovery Environment,W,B,SS,System-Recovery-Clean-Deploy,
+Built-in Windows Time Service,W,B,SS,Clock-System-Schedule-Sync,
+Built-in Windows Update,W,B,SS,Firmware-OS-Sync-Deploy,
+Built-in winget,W,B,SS,Package-PackageManager-Search-Deploy,
+Built-in Wireless Diagnostics,M,B,SS,WiFi-Networking-Monitor-Calculate,
+Built-in XProtect,M,B,SS,Malware-Antivirus-Scan-Clean,
+Bun,W-M-L,N,SS,Runtime-Backend-Deploy-Automate,https://bun.sh
+BusyBox,L,N,SS,Utility-Linux-Author-Automate,https://busybox.net
+BusyBox-w32,W,P,SS,Shell-Terminal-Author-Automate,https://frippery.org
+Buy Me a Coffee,W-A-I-M-L,C,CT,Donation-CreatorEconomy-Pay-Shop,https://buymeacoffee.com
+Caddy,W-M-L,N,SS,Server-WebHosting-Deploy-Encrypt,https://caddyserver.com
+Calf Studio Gear,L,N,MC,Plugin-Audio-Edit-Integrate,https://calf-studio-gear.org
+Calibre,W-M-L,P,OD,Ebook-Library-Group-Convert,https://calibre-ebook.com
+Calibre-Web,W-A-I-M-L,S,OD,Ebook-Library-Search-Convert,https://github.com
+Canta,A,N,SS,Bloatware-System-Clean-Filter,https://github.com
+Canva Free,W-A-I-M-L,C,MC,Graphic-Design-Format-Collaborate,https://canva.com
+CapCut,W-A-I-M-L,C,MC,Video-Editing-Edit-Trim,https://capcut.com
+Cara,W-A-I-M-L,C,CT,Artwork-Portfolio-Publish-Subscribe,https://cara.app/
+Carbon,W-A-I-M-L,L,MC,Code-Design-Format-Export,https://carbon.now.sh/
+CashKaro,W-A-I-M-L,C,CT,Cashback-Shopping-Track-Pay,https://cashkaro.com
+ccMixter,W-A-I-M-L,O,OD,Remix-Music-Search-Upload,https://ccmixter.org
+CDBurnerXP Portable,W,P,MC,ISO-OpticalDisc-Export-Format,https://cdburnerxp.se
+CesiumJS,W-A-I-M-L,L,OD,Globe-Geospatial-Visualize-Simulate,https://cesium.com
+changedetectionio,W-A-I-M-L,S,SS,Webpage-Monitoring-Track-Automate,https://changedetection.io
+ChatGPT,W-A-I-M-L,C,MC,Prompt-Assistant-Generate-Summarize,https://chatgpt.com
+CheerpJ,W-M-L,L,MC,Java-Legacy-Simulate-Convert,https://cheerpj.com/
+chezmoi,W-M-L,P,SS,Dotfile-Configuration-Sync-Deploy,https://chezmoi.io
+chkrootkit,L,N,SS,Rootkit-Security-Scan-Monitor,https://chkrootkit.org
+Chrome DevTools,W-M-L,L,SS,DOM-WebDev-Monitor-Simulate,https://chrome.com
+chrony,L,N,SS,Clock-System-Schedule-Sync,https://chrony-project.org
+ClamAV,W-M-L,P,SS,Malware-Antivirus-Scan-Clean,https://clamav.net
+Claude,W-A-I-M-L,C,MC,Prompt-Assistant-Generate-Author,https://claude.ai
+Cloudflare,W-A-I-M-L,C,SS,CDN-Networking-Deploy-Encrypt,https://cloudflare.com
+Cloudflare One Client,W-A-I-M-L,N,SS,ZeroTrust-Networking-Authenticate-Encrypt,https://cloudflare.com
+Cloudflare WARP,W-A-I-M-L,N,SS,VPN-Networking-Encrypt-Authenticate,https://1.1.1
+cloudflared,W-M-L,N,SS,Tunnel-Networking-Deploy-Encrypt,https://github.com
+CMake,W-M-L,N,SS,Build-Compilation-Automate-Deploy,https://cmake.org
+Cobalt,W-A-I-M-L,O,CI,Media-Downloader-Convert-Export,https://cobalt.tools/
+code-server,W-A-I-M-L,S,MC,Code-Development-Author-Deploy,https://coder.com
+Codeberg,W-A-I-M-L,C,SS,Repository-Git-Collaborate-Deploy,https://codeberg.org/
+Codeberg Pages,W-A-I-M-L,C,SS,Website-StaticHosting-Deploy-Publish,https://codeberg.page
+Codidact,W-A-I-M-L,S,CT,Question-Community-Author-Tag,https://codidact.org/
+CogSend,W-A-I-M-L,S,CT,Post-Socialmedia-Schedule-Publish,https://github.com
+Collabora Office,W-A-I-M-L,N,MC,Document-Productivity-Author-Collaborate,https://collaboraoffice.com
+CoMaps,A-I,N,OD,Map-Navigation-Search-Track,https://comaps.app
+ComfyUI,W-M-L,S,MC,Workflow-ImageGen-Generate-Automate,https://comfy.org
+ConvertAll,W-M-L,N,MC,Unit-Measurement-Convert-Calculate,https://bellz.org
+Copyparty,W-M-L,S,CT,File-FileServer-Upload-Sync,https://github.com/9001/copyparty
+Cork,M,N,SS,Package-Homebrew-Search-Deploy,https://corkmac.app
+CotEditor,M,N,MC,Code-TextEditor-Author-Edit,https://coteditor.com
+cppcryptfs,W,P,SS,Vault-Encryption-Encrypt-Group,https://github.com
+Crow Translate,W-L,P,MC,Text-Translation-Convert-Export,https://kde.org
+Cryptomator,W-A-I-M-L,N,SS,Vault-Encryption-Encrypt-Sync,https://cryptomator.org
+CryptPad,W-A-I-M-L,S,MC,Document-Privacy-Author-Collaborate,https://cryptpad.org/
+CryptPad Office,W-A-I-M-L,S,MC,Document-Privacy-Author-Collaborate,https://cryptpad.org
+Cube 2 Sauerbraten,W-M-L,L,MC,Game-WebAssembly-Simulate-Collaborate,https://sauerbraten.org
+Cuelinks,W-A-I-M-L,C,CT,Affiliate-Monetization-Track-Integrate,https://cuelinks.com
+Cwtch,W-A-I-M-L,N,CT,Message-Privacy-Message-Encrypt,https://cwtch.im
+CyberChef,W-A-I-M-L,L,MC,Data-Cryptography-Convert-Encrypt,https://gchq.github.io/CyberChef/
+Czkawka,W-M-L,P,SS,Duplicate-Storage-Scan-Clean,https://github.com
+darktable,W-M-L,N,MC,RAW-Photography-Edit-Group,https://darktable.org
+Datasette CRM,W-A-I-M-L,S,OD,Customer-CRM-Filter-Group,https://datasette.io/
+Datasette Lite,W-A-I-M-L,L,OD,SQLite-Database-Filter-Visualize,https://datasette.io
+DAVx5,A,N,SS,CalDAV-Contacts-Sync-Authenticate,https://davx5.com
+DbDelve,W-M-L,N,OD,Database-SQL-Filter-Visualize,https://github.com
+DBeaver Community,W-M-L,P,OD,Database-SQL-Filter-Visualize,https://dbeaver.io
+Deadshotio,W-A-I-M-L,O,MC,Game-FPS-Simulate-Collaborate,https://deadshot.io
+debsums,L,N,SS,Package-Security-Authenticate-Monitor,https://debian.org
+DeepFilterNet,W-A-I-M-L,L,MC,Speech-Audio-Clean-Export,https://huggingface.co
+DeepSeek,W-A-I-M-L,C,MC,Prompt-Reasoning-Generate-Calculate,https://deepseek.com
+Demucs,W-A-I-M-L,O,MC,Audio-Music-Trim-Export,https://huggingface.co/spaces/akhaliq/demucs
+Demus,I-M,N,OD,Music-Streaming-Search-Group,https://demus.app/
+Deno,W-M-L,N,SS,Runtime-Backend-Deploy-Automate,https://deno.com
+deSEC,W-A-I-M-L,O,SS,DNS-Networking-Encrypt-Integrate,https://desec.io
+Device Info HW,A,N,SS,Hardware-Diagnostics-Monitor-Export,https://deviceinfohw.ru
+devilspie2,L,N,OD,Window-Automation-Automate-Format,https://nongnu.org
+Diaspora,W-A-I-M-L,S,CT,Post-Socialmedia-Publish-Message,https://diasporafoundation.org/
+DictTango,A,N,OD,Dictionary-OfflineKnowledge-Search-Filter,https://github.com
+Diffchecker,W-A-I-M-L,O,MC,Text-Comparison-Filter-Format,https://diffchecker.com
+digiKam,W-M-L,P,OD,Photo-DAM-Group-Tag,https://digikam.org
+DigiLocker,W-A-I-M-L,C,OD,Certificate-Governance-Authenticate-Export,https://digilocker.gov.in
+DirectWrite,W,B,MC,Font-Windows-Format-Visualize,
+Discourse,W-A-I-M-L,S,CT,Forum-Community-Publish-Collaborate,https://discourse.org
+Disk Usage Analyzer,L,N,SS,Disk-Storage-Visualize-Clean,https://gnome.org
+DiskUsage,A,N,SS,Storage-Diagnostics-Visualize-Clean,https://github.com
+DISM,W,B,SS,Image-Deployment-Deploy-Clean,
+Disroot,W-A-I-M-L,C,CT,Email-Privacy-Message-Encrypt,https://disroot.org
+DNSCloak,I,N,SS,DNS-Networking-Encrypt-Filter,https://github.com
+dnscrypt-proxy,W-M-L,P,SS,DNS-Networking-Encrypt-Filter,https://github.com
+Docker,W-M-L,N,SS,Container-DevOps-Deploy-Isolate,https://docker.com
+Dodo Payments,W-A-I-M-L,C,CT,Checkout-MerchantOfRecord-Pay-Integrate,https://dodopayments.com
+Dragonfly,L,S,SS,Cache-Database-Sync-Monitor,https://dragonflydb.io
+drawio,W-A-I-M-L,L,MC,Diagram-Architecture-Draw-Export,https://diagrams.net
+Droid-ify,A,N,SS,App-PackageManager-Search-Deploy,https://github.com
+DroidFS,A,N,SS,Vault-Encryption-Encrypt-Group,https://github.com
+Dropbox,W-A-I-M-L,C,SS,File-CloudStorage-Sync-Backup,https://dropbox.com
+Dub,W-A-I-M-L,S,OD,Link-Attribution-Track-Visualize,https://dub.co/
+DuckDB,W-M-L,N,OD,Analytics-Database-Calculate-Visualize,https://duckdb.org
+DuckDB-wasm,W-A-I-M-L,L,OD,Analytics-Database-Calculate-Visualize,https://duckdb.org
+DuckDB-Wasm,W-A-I-M-L,L,OD,Analytics-Database-Calculate-Visualize,https://duckdb.org
+DuckDuckGo Autocomplete,W-A-I-M-L,O,CI,Query-SEO-Search-Integrate,https://ac.duckduckgo.com/ac/
+EarnKaro,A-I,N,CT,Affiliate-Cashback-Track-Pay,https://earnkaro.com
+Easy Hindi Typing,W-A-I-M-L,O,MC,Script-IndicTyping-Author-Convert,https://easyhindityping.com
+EasyEffects,L,N,MC,Equalizer-Audio-Edit-Customize,https://github.com
+EDS Lite,A,N,SS,Container-VeraCrypt-Encrypt-Group,https://sovworks.com
+Electrum Bitcoin Wallet,W-A-M-L,N,CT,Bitcoin-Cryptocurrency-Pay-Encrypt,https://electrum.org
+eqMac,M,N,MC,Equalizer-Audio-Edit-Customize,https://eqmac.app
+Equalizer APO,W,N,MC,Equalizer-Audio-Edit-Customize,https://sourceforge.net
+ERPNext,W-A-I-M-L,S,OD,Enterprise-ERP-Track-Automate,https://frappe.io/erpnext
+Escrcpy,W-M-L,P,CT,Screen-Android-Stream-Simulate,https://github.com
+Espanso,W-M-L,P,MC,Snippet-TextExpansion-Author-Automate,https://espanso.org
+eSpeak NG,W-M-L,P,MC,Speech-TTS-Generate-Export,https://github.com
+Etar,A,N,OD,Event-Scheduling-Schedule-Sync,https://github.com
+EtchDroid,A,N,SS,ISO-OS-Export-Deploy,https://etchdroid.app
+EUorg,W-A-I-M-L,O,SS,Domain-Networking-Assign-Integrate,https://eu.org
+Europeana,W-A-I-M-L,O,OD,Artifact-Culture-Search-Filter,https://www.europeana.eu/
+Evertag,I,N,OD,Metadata-Audio-Tag-Edit,https://everappz.com
+Evidence,W-A-I-M-L,S,OD,Report-BusinessIntelligence-Visualize-Publish,https://evidence.dev
+Excalidraw,W-A-I-M-L,L,MC,Whiteboard-Diagramming-Draw-Collaborate,https://excalidraw.com
+Exercism,W-A-I-M-L,C,MC,Exercise-Programming-Author-Simulate,https://exercism.org
+ExifTool,W-M-L,P,OD,Metadata-Photography-Edit-Clean,https://exiftool.org
+Facebook,W-A-I-M-L,C,CT,Post-Socialmedia-Publish-Message,https://facebook.com
+Fail2ban,L,N,SS,Intrusion-Security-Filter-Monitor,https://github.com
+fastfetch,W-M-L,P,SS,System-Diagnostics-Monitor-Export,https://github.com
+FeatherPad,L,N,MC,Code-TextEditor-Author-Edit,https://github.com
+Fennec F-Droid,A,N,OD,Webpage-Browser-Search-Encrypt,https://f-droid.org
+Ferdium,W-M-L,P,CT,Workspace-Messaging-Message-Group,https://ferdium.org
+FFmpeg,W-M-L,P,MC,Media-Video-Convert-Trim,https://ffmpeg.org
+FFmpeg Batch AV Converter,W,P,MC,Media-Video-Convert-Compress,https://sourceforge.net
+ffmpegwasm,W-M-L,L,MC,Media-Video-Convert-Trim,https://ffmpegwasm.netlify.app/
+Files App,W,N,OD,File-Storage-Group-Search,https://files.community
+Findroid,A-I,N,OD,Video-Jellyfin-Search-Export,https://github.com
+Firebase,W-A-I-M-L,C,SS,Backend-Cloud-Deploy-Authenticate,https://google.com
+Firejail,L,N,SS,Sandbox-Security-Isolate-Authenticate,https://wordpress.com
+Firetools,L,N,SS,Sandbox-Security-Monitor-Group,https://github.com
+Flameshot,W-M-L,P,CI,Screenshot-Image-Record-Edit,https://flameshot.org
+Flipkart,W-A-I-M-L,C,CT,Product-Ecommerce-Shop-Pay,https://flipkart.com
+Flohmarkt,W-A-I-M-L,S,CT,Classified-Fediverse-Shop-Publish,https://flohmarkt.social
+Flow Launcher,W,P,OD,Launcher-Productivity-Search-Group,https://flowlauncher.com
+Flow Music,W-A-I-M-L,C,MC,Song-Music-Generate-Edit,https://www.flowmusic.app/
+fnm,W-M-L,N,SS,NodeJS-VersionManager-Deploy-Automate,https://github.com
+Focalboard,W-A-I-M-L,S,OD,Task-ProjectManagement-Group-Collaborate,https://focalboard.com
+Foliate,M-L,N,OD,Ebook-Reading-Search-Bookmark,https://github.io
+Fontsource,W-A-I-M-L,O,OD,Font-Typography-Search-Export,https://fontsource.org/
+Forest,W-A-I-M-L,C,OD,Timer-Focus-Track-Schedule,https://forestapp.cc
+Forgejo,W-A-I-M-L,S,SS,Repository-Git-Collaborate-Automate,https://forgejo.org/
+Formbricks,W-A-I-M-L,S,CI,Survey-Feedback-Author-Visualize,https://formbricks.com/
+Fossify Calculator,A,N,MC,Expression-Mathematics-Calculate-Convert,https://fossify.org
+Fossify Calendar,A,N,OD,Event-Scheduling-Schedule-Sync,https://fossify.org
+Fossify Camera,A,N,CI,Photo-Photography-Record-Capture,https://fossify.org
+Fossify Clock,A,N,OD,Alarm-TimeTracking-Schedule-Track,https://fossify.org
+Fossify Contacts,A,N,OD,Contact-AddressBook-Group-Sync,https://fossify.org
+Fossify Documents,A,N,OD,Document-Reader-Search-Group,https://fossify.org
+Fossify File Manager,A,N,OD,File-Storage-Group-Search,https://fossify.org
+Fossify Gallery,A,N,OD,Photo-Media-Group-Edit,https://fossify.org
+Fossify Launcher,A,N,OD,Home-Customization-Group-Search,https://fossify.org
+Fossify Messages,A,N,CT,SMS-Messaging-Message-Search,https://fossify.org
+Fossify Music Player,A,N,OD,Audio-Music-Group-Filter,https://fossify.org
+Fossify Notes,A,N,MC,Note-Writing-Author-Group,https://fossify.org
+Fossify Phone,A,N,CT,Call-Telephony-Call-Log,https://fossify.org
+Fossify Voice Recorder,A,N,CI,Audio-Recording-Record-Export,https://fossify.org
+Frappe Books,W-M-L,N,OD,Ledger-Accounting-Log-Calculate,https://frappe.io
+Frappe HR,W-A-I-M-L,S,OD,Payroll-HR-Schedule-Track,https://frappe.io/hr
+freac,W-M-L,P,MC,Audio-Music-Convert-Compress,https://freac.org
+freeCodeCamp,W-A-I-M-L,C,OD,Curriculum-Programming-Author-Simulate,https://freecodecamp.org
+FreeFileSync,W-M-L,P,SS,File-Backup-Sync-Backup,https://freefilesync.org
+Freesound,W-A-I-M-L,O,OD,Sound-Audio-Search-Upload,https://freesound.org/
+FreshRSS,W-A-I-M-L,S,CI,Feed-News-Subscribe-Filter,https://freshrss.org/
+Friction Graphics,W-M-L,N,MC,Animation-MotionGraphics-Draw-Export,https://friction.graphics
+Friendica,W-A-I-M-L,S,CT,Post-Fediverse-Publish-Message,https://friendi.ca/
+fzf,W-M-L,N,OD,Text-Terminal-Search-Filter,https://github.com
+Galene,W-A-I-M-L,S,CT,Meeting-WebRTC-Call-Broadcast,https://galene.org/
+GameNative,A,N,MC,Game-Emulation-Simulate-Deploy,https://github.com
+Geany,W-M-L,P,MC,Code-IDE-Author-Edit,https://geany.org
+Gemini CLI,W-M-L,N,MC,Agent-Terminal-Generate-Automate,https://github.com
+Gemini Code Assist,W-M-L,C,MC,Code-Development-Generate-Edit,https://docs.cloud.google.com/gemini/docs/codeassist/overview
+GeoGebra,W-A-I-M-L,L,MC,Graph-Mathematics-Calculate-Visualize,https://geogebra.org
+geojsonio,W-A-I-M-L,L,MC,GeoJSON-Mapping-Edit-Visualize,https://geojson.io/
+Ghost,W-A-I-M-L,S,MC,Newsletter-Publishing-Author-Publish,https://ghost.org
+Ghostfolio,W-A-I-M-L,S,OD,Portfolio-Finance-Track-Visualize,https://ghostfol.io
+ghostwriter,W-M-L,P,MC,Markdown-Writing-Author-Format,https://kde.org
+GIMP,W-M-L,P,MC,Image-Design-Edit-Draw,https://gimp.org
+Git,W-M-L,P,SS,Repository-Git-Sync-Collaborate,https://git-scm.com
+Gitea,W-M-L,S,SS,Repository-Git-Collaborate-Automate,https://gitea.com
+GitHub,W-A-I-M-L,C,SS,Repository-Git-Collaborate-Deploy,https://github.com
+GitSync,A-I,N,SS,Repository-Git-Sync-Automate,https://github.com
+Gittyup,W-M-L,N,SS,Repository-Git-Group-Collaborate,https://github.io
+Glaxnimate,W-M-L,N,MC,Vector-Animation-Draw-Export,https://glaxnimate.org/
+GlazeWM,W,N,OD,Window-TilingWM-Group-Format,https://github.com
+Gmail,W-A-I-M-L,C,CT,Email-Messaging-Message-Filter,https://google.com
+gMTP,L,N,CT,File-AndroidTransfer-Upload-Sync,https://sourceforge.io
+GNOME Evolution,L,N,CT,Email-Groupware-Message-Schedule,https://gnome.org
+GNOME Weather,L,N,OD,Forecast-Weather-Visualize-Track,https://gnome.org
+GNU Coreutils,L,B,SS,Utility-Linux-Author-Automate,
+GoatCounter,W-A-I-M-L,S,OD,Traffic-Analytics-Track-Visualize,https://www.goatcounter.com/
+gocryptfs,M-L,N,SS,Vault-Encryption-Encrypt-Group,https://nuetzlich.net
+Godot Engine,W-M-L,P,MC,Game-GameDev-Author-Simulate,https://godotengine.org
+Godot Web Editor,W-M-L,L,MC,Game-GameDev-Author-Simulate,https://godotengine.org
+Golang,W-M-L,N,MC,Code-Programming-Author-Deploy,https://go.dev
+GoldenDict-ng,W-M-L,P,OD,Dictionary-OfflineKnowledge-Search-Filter,https://github.io
+Google AI Mode,W-A-I-M-L,O,OD,Query-Search-Search-Summarize,https://google.com
+Google AI Studio,W-A-I-M-L,C,MC,Model-Development-Generate-Simulate,https://aistudio.google.com/
+Google Alerts,W-A-I-M-L,C,CI,Mention-Monitoring-Subscribe-Track,https://google.com
+Google Analytics 4,W-A-I-M-L,C,OD,Traffic-Analytics-Track-Visualize,https://google.com
+Google Antigravity,W-A-I-M-L,C,MC,Agent-Development-Author-Automate,https://antigravity.google/
+Google Apps Script,W-A-I-M-L,C,SS,Script-Automation-Automate-Integrate,https://google.com
+Google Arts and Culture,W-A-I-M-L,O,OD,Artifact-Culture-Search-Visualize,https://google.com
+Google Autocomplete,W-A-I-M-L,O,CI,Query-SEO-Search-Integrate,https://google.com
+Google Books,W-A-I-M-L,O,OD,Book-Research-Search-Bookmark,https://google.com
+Google Cloud Skills Boost,W-A-I-M-L,C,OD,Lab-CloudTraining-Simulate-Track,https://cloudskillsboost.google
+Google Colab,W-A-I-M-L,C,MC,Notebook-DataScience-Author-Calculate,https://google.com
+Google Digital Garage,W-A-I-M-L,O,OD,Course-Marketing-Search-Subscribe,https://exceedlms.com
+Google Docs,W-A-I-M-L,C,MC,Document-Productivity-Author-Collaborate,https://google.com
+Google Drawings,W-A-I-M-L,C,MC,Diagram-Design-Draw-Collaborate,https://google.com
+Google Drive,W-A-I-M-L,C,SS,File-CloudStorage-Sync-Collaborate,https://google.com
+Google Earth Web,W-A-I-M-L,O,OD,Globe-Geospatial-Visualize-Search,https://google.com
+Google Finance,W-A-I-M-L,O,OD,Stock-Finance-Track-Visualize,https://google.com
+Google Flow,W-A-I-M-L,C,MC,Video-Filmmaking-Generate-Edit,https://flow.google.com/
+Google Fonts,W-A-I-M-L,O,OD,Font-Typography-Search-Export,https://google.com
+Google for Developers,W-A-I-M-L,O,OD,Documentation-Development-Search-Filter,https://google.com
+Google Forms,W-A-I-M-L,C,CI,Survey-Feedback-Author-Visualize,https://google.com
+Google ImageFX,W-A-I-M-L,C,MC,Image-Design-Generate-Edit,https://aistudio.google.com/experiments/imagefx
+Google Input Tools Web,W-A-I-M-L,O,MC,Text-Transliteration-Author-Convert,https://www.google.com/inputtools/
+Google Keep,W-A-I-M-L,C,MC,Note-NoteTaking-Author-Group,https://google.com
+Google Lens,W-A-I-M-L,O,CI,Object-VisualSearch-Scan-Search,https://google.com
+Google Maps,W-A-I-M-L,O,OD,Map-Navigation-Search-Track,https://google.com
+Google Pay,A-I,N,CT,Payment-UPI-Pay-Authenticate,https://google.com
+Google Photos,W-A-I-M-L,C,OD,Photo-CloudStorage-Backup-Search,https://google.com
+Google Scholar,W-A-I-M-L,O,OD,Paper-Research-Search-Filter,https://google.com
+Google Search Console,W-A-I-M-L,C,OD,Website-SEO-Monitor-Visualize,https://google.com
+Google Sheets,W-A-I-M-L,C,MC,Spreadsheet-Productivity-Calculate-Collaborate,https://google.com
+Google Sites,W-A-I-M-L,C,MC,Website-WebBuilder-Author-Publish,https://google.com
+Google Skillshop,W-A-I-M-L,O,OD,Course-Advertising-Search-Subscribe,https://withgoogle.com
+Google Slides,W-A-I-M-L,C,MC,Presentation-Productivity-Author-Collaborate,https://google.com
+Google Tag Manager,W-A-I-M-L,C,SS,Tag-Analytics-Automate-Deploy,https://google.com
+Google Tasks,W-A-I-M-L,C,OD,Task-Productivity-Schedule-Track,https://google.com
+Google Trends,W-A-I-M-L,O,OD,Keyword-Analytics-Visualize-Filter,https://google.com
+Google Vids,W-A-I-M-L,C,MC,Video-Presentation-Generate-Collaborate,https://workspace.google.com/intl/en_in/products/vids/
+Gopeed,W-A-I-M-L,N,CI,Download-FileTransfer-Upload-Automate,https://gopeed.com
+GParted Live,W-M-L,P,SS,Partition-Storage-Format-Clean,https://gparted.org
+GPG Suite,M,N,SS,Key-Encryption-Encrypt-Authenticate,https://gpgtools.org
+Gpg4win,W,P,SS,Key-Encryption-Encrypt-Authenticate,https://gpg4win.org
+GPU Screen Recorder,L,N,CI,Video-ScreenCapture-Record-Export,https://dec05eba.com
+GrandPerspective,M,N,SS,Disk-Storage-Visualize-Clean,https://sourceforge.net
+Grocy,W-A-I-M-L,S,OD,Grocery-Household-Track-Schedule,https://grocy.info
+Grow with Google,W-A-I-M-L,O,OD,Course-Career-Search-Subscribe,https://grow.google
+Grsync,W-M-L,N,SS,File-Backup-Sync-Backup,https://opbyte.it
+Gufw Firewall,L,N,SS,Firewall-Security-Monitor-Filter,https://gufw.org
+gum,W-M-L,N,MC,Prompt-ShellScript-Author-Format,https://github.com
+Gumroad,W-A-I-M-L,C,CT,DigitalProduct-CreatorEconomy-Shop-Pay,https://gumroad.com
+Hammerspoon,M,N,SS,Shortcut-Automation-Automate-Integrate,https://hammerspoon.org
+Handy,W-M-L,P,CI,Audio-Transcription-Transcribe-Export,https://github.com
+HardeningKitty,W,P,SS,Audit-Security-Monitor-Calculate,https://github.com
+Hardinfo2,L,N,SS,Hardware-Diagnostics-Monitor-Export,https://github.com
+Hasleo EasyUEFI,W,N,SS,Bootloader-UEFI-Deploy-Backup,https://easyuefi.com
+Heimdall,W-M-L,N,SS,Firmware-Samsung-Deploy-Backup,https://glassechidna.com.au
+HeliBoard Keyboard,A,N,MC,Keyboard-Input-Author-Customize,https://github.com
+Heroic Games Launcher,W-M-L,N,OD,Game-Launcher-Deploy-Group,https://heroicgameslauncher.com
+Home Assistant,W-A-I-M-L,S,SS,Device-SmartHome-Automate-Monitor,https://home-assistant.io
+Homebox,W-A-I-M-L,S,OD,Inventory-Home-Tag-Track,https://homebox.software
+Homebrew,M-L,N,SS,Package-PackageManager-Search-Deploy,https://brew.sh
+Homebrew Dylibs,M,N,SS,Library-macOS-Integrate-Deploy,https://brew.sh
+Hono,W-M-L,N,SS,API-WebDev-Integrate-Deploy,https://hono.dev
+Hoppscotch,W-A-I-M-L,L,SS,API-Development-Simulate-Integrate,https://hoppscotch.io
+Hosting AU,M,N,MC,Plugin-Audio-Edit-Integrate,http://ju-x.com
+Hostinger,W-A-I-M-L,C,CT,Server-WebHosting-Shop-Deploy,https://hostinger.com
+Hourglass Portable,W,P,OD,Timer-TimeTracking-Schedule-Track,https://dziemborowicz.com
+htop,M-L,N,SS,Process-Diagnostics-Monitor-Visualize,https://htop.dev
+HTTPX,W-M-L,N,SS,API-Networking-Integrate-Automate,https://python-httpx.org
+Hugging Face Spaces,W-A-I-M-L,O,SS,Model-Deployment-Deploy-Simulate,https://huggingface.co/spaces
+Hugo,W-M-L,N,MC,Website-StaticSite-Author-Deploy,https://gohugo.io
+HWiNFO64,W,P,SS,Hardware-Diagnostics-Monitor-Export,https://hwinfo.com
+Hypatia,A,N,SS,Malware-Antivirus-Scan-Monitor,https://github.com
+Hyper-V,W,B,SS,VM-Virtualization-Simulate-Deploy,
+Hypnotix,L,N,OD,Stream-IPTV-Search-Group,https://github.com
+IBus m17n,L,N,MC,Script-IndicTyping-Author-Convert,https://github.com
+icanhazip,W-A-I-M-L,O,SS,IPAddress-Networking-Monitor-Export,https://icanhazip.com
+ICANN Lookup,W-A-I-M-L,O,OD,Domain-Networking-Search-Filter,https://lookup.icann.org/
+IcedTea-Web,W-M-L,N,MC,Java-Legacy-Simulate-Deploy,https://adoptium.net
+ifconfigme,W-A-I-M-L,O,SS,IPAddress-Networking-Monitor-Export,https://ifconfig.me
+IINA,M,N,OD,Video-MediaPlayer-Stream-Format,https://iina.io
+Image Toolbox,A,N,MC,Image-Photography-Edit-Convert,https://github.com
+IMGLY Background Removal,W-A-I-M-L,L,MC,Image-Photography-Clean-Export,https://img.ly/demos/background-removal/web/
+Immich,W-A-I-M-L,S,OD,Photo-Backup-Backup-Search,https://immich.app
+IMPPAT,W-A-I-M-L,O,OD,Phytochemical-Cheminformatics-Search-Filter,https://cb.imsc.res.in/imppat/
+Incompetech,W-A-I-M-L,O,OD,Music-RoyaltyFree-Search-Filter,https://incompetech.com/music/royalty-free/music.html
+Indane Gas Portal,W-A-I-M-L,O,CT,LPG-Utility-Book-Pay,https://indianoil.in
+India Typing,W-A-I-M-L,O,MC,Script-IndicTyping-Author-Convert,https://indiatyping.com
+IndianOil Customer Portal,W-A-I-M-L,O,CT,LPG-Utility-Book-Pay,https://indianoil.in
+IndianOil ONE,A-I,N,CT,LPG-Utility-Book-Pay,https://indianoil.in
+Inkscape,W-M-L,P,MC,Vector-Design-Draw-Export,https://inkscape.org
+Inno Setup,W,N,SS,Installer-Packaging-Deploy-Compress,https://jrsoftware.org
+Instagram,W-A-I-M-L,C,CT,Photo-Socialmedia-Publish-Message,https://instagram.com
+Insular,A,N,SS,WorkProfile-Privacy-Isolate-Authenticate,https://gitlab.io
+Invidious,W-A-I-M-L,S,OD,Video-Privacy-Search-Subscribe,https://invidious.io/
+Invoice Ninja,W-A-I-M-L,S,CT,Invoice-Billing-Pay-Track,https://invoiceninja.com
+IPTV Web Player,W-A-I-M-L,L,OD,Stream-IPTV-Search-Group,https://github.com
+IRCTC Rail Connect,A-I,N,CT,Train-Travel-Book-Pay,https://irctc.co.in
+IronFox,A,N,OD,Webpage-Browser-Search-Encrypt,https://gitlab.com
+iSH Shell,I,N,SS,Linux-Terminal-Author-Automate,https://ish.app
+IT-Tools,W-A-I-M-L,L,MC,Utility-Development-Convert-Generate,https://it-tools.tech/
+iTorrent,I,N,CI,Torrent-FileSharing-Upload-Group,https://github.com
+Jamendo,W-A-I-M-L,O,OD,Music-Streaming-Search-Export,https://www.jamendo.com/
+Jan Aushadhi,W-A-I-M-L,O,OD,Medicine-Healthcare-Search-Filter,https://janaushadhi.gov.in/
+Jellyfin,W-A-I-M-L,S,OD,Media-Streaming-Group-Broadcast,https://jellyfin.org
+Jellyfin MPV Shim,W-M-L,N,OD,Video-Jellyfin-Stream-Format,https://github.com
+Job Scheduler,L,B,SS,Cron-Automation-Schedule-Automate,
+Joplin,W-A-I-M-L,N,OD,Note-KnowledgeBase-Author-Sync,https://joplinapp.org
+Jules,W-A-I-M-L,C,SS,Repository-Development-Automate-Deploy,https://jules.google/
+JupyterLite,W-A-I-M-L,L,MC,Notebook-DataScience-Author-Simulate,https://readthedocs.io
+Kate,W-M-L,P,MC,Code-TextEditor-Author-Edit,https://kate-editor.org
+Kdenlive,W-M-L,P,MC,Video-Editing-Edit-Trim,https://kdenlive.org
+KeePassDX,A,N,SS,Password-Security-Encrypt-Authenticate,https://keepassdx.com
+KeePassXC,W-M-L,N,SS,Password-Security-Encrypt-Authenticate,https://keepassxc.org
+Key Mapper,A,N,SS,Shortcut-Hardware-Automate-Simulate,https://keymapper.club
+Keywords Everywhere,W-M-L,L,OD,Keyword-SEO-Search-Visualize,https://keywordseverywhere.com
+Kid3,W-A-M-L,N,OD,Metadata-Audio-Tag-Edit,https://kde.org
+Killercoda,W-A-I-M-L,O,MC,Cluster-Kubernetes-Simulate-Deploy,https://killercoda.com
+Kind,W-M-L,P,SS,Cluster-Kubernetes-Simulate-Deploy,https://k8s.io
+Kiwix,W-A-I-M-L,N,OD,Wikipedia-OfflineKnowledge-Search-Bookmark,https://kiwix.org
+Klavaro,W-M-L,N,MC,Typing-SpeedTraining-Simulate-Track,https://sourceforge.io
+Kleki,W-A-I-M-L,L,MC,Painting-Illustration-Draw-Export,https://kleki.com/
+KNIME,W-M-L,N,OD,Workflow-DataScience-Visualize-Calculate,https://knime.com
+Kodi,W-A-I-M-L,N,OD,Media-HomeTheater-Group-Broadcast,https://kodi.tv
+Kofi,W-A-I-M-L,C,CT,Donation-CreatorEconomy-Pay-Shop,https://ko-fi.com
+Kokoro-TTS,W-M-L,N,MC,Speech-TTS-Generate-Export,https://github.com
+Kokoro-Web,W-A-I-M-L,L,MC,Speech-Audio-Generate-Export,https://huggingface.co
+KOReader,A-L,N,OD,Ebook-Reading-Search-Bookmark,https://koreader.rocks
+Krita,W-A-M-L,N,MC,Painting-Illustration-Draw-Edit,https://krita.org
+Krokiet,W-M-L,P,SS,Duplicate-Storage-Scan-Clean,https://github.com
+Kubernetes Docs,W-A-I-M-L,O,OD,Documentation-DevOps-Search-Filter,https://kubernetes.io
+Kuku FM,A-I,C,OD,Audiobook-Audio-Search-Subscribe,https://kukufm.com
+Kutt,W-A-I-M-L,S,OD,Link-URLShortener-Track-Filter,https://kutt.to/
+Kvaesitso Launcher,A,N,OD,Launcher-Productivity-Search-Group,https://mm20.de
+KVM,L,B,SS,Kernel-Virtualization-Simulate-Deploy,
+LALALAI,W-A-I-M-L,O,MC,Stem-Audio-Trim-Export,https://lalal.ai
+LanguageTool,W-A-I-M-L,S,MC,Grammar-Writing-Edit-Clean,https://languagetool.org
+LazPaint,W-M-L,N,MC,Image-Design-Edit-Draw,https://github.io
+lazygit,W-M-L,N,SS,Git-Development-Group-Automate,https://github.com
+Lemmy,W-A-I-M-L,S,CT,Forum-Fediverse-Publish-Subscribe,https://join-lemmy.org/
+Lexicon,W-M-L,N,OD,Library-DJ-Group-Tag,https://lexicondj.com
+libasound2-dev,L,N,MC,Audio-ALSA-Integrate-Compile,https://alsa-project.org
+libdbus-1-dev,L,N,SS,IPC-Linux-Integrate-Compile,https://freedesktop.org
+Liberapay,W-A-I-M-L,C,CT,Donation-Crowdfunding-Pay-Subscribe,https://liberapay.com
+libespeak-ng-dev,L,N,MC,Speech-TTS-Generate-Compile,https://github.com
+libffi-dev,L,N,SS,FFI-Development-Integrate-Compile,https://sourceware.org
+libfltk13-dev,L,N,MC,GUI-Development-Draw-Compile,https://fltk.org
+libgtk-layer-shell-dev,L,N,MC,Wayland-Desktop-Draw-Compile,https://github.com
+libmpv-dev,L,N,MC,Video-MediaPlayer-Integrate-Compile,https://mpv.io
+libnss3-tools,L,N,SS,Certificate-Security-Authenticate-Encrypt,https://mozilla.org
+libpam-tmpdir,L,N,SS,Directory-Security-Isolate-Encrypt,https://debian.org
+LibreOffice Portable,W,P,MC,Document-Productivity-Author-Format,https://libreoffice.org
+Librera Reader,A,N,OD,Ebook-Reading-Search-Bookmark,https://librera.mobi
+LibreSpeed,W-A-I-M-L,S,SS,Bandwidth-Networking-Monitor-Calculate,https://librespeed.org/
+LibreTorrent,W-A-M-L,N,CI,Torrent-FileSharing-Upload-Group,https://github.com
+LibreTranslate,W-A-I-M-L,S,MC,Text-Translation-Convert-Integrate,https://libretranslate.com
+LibreWolf,W-M-L,P,OD,Webpage-Browser-Search-Encrypt,https://librewolf.net
+LibriVox,W-A-I-M-L,O,OD,Audiobook-Literature-Search-Export,https://librivox.org/
+libsqlite3-dev,L,N,SS,SQLite-Development-Integrate-Compile,https://sqlite.org
+libssl-dev,L,N,SS,TLS-Development-Encrypt-Compile,https://openssl.org
+libudev-dev,L,N,SS,Device-Linux-Monitor-Compile,https://freedesktop.org
+libxft-dev,L,N,MC,Font-X11-Format-Compile,https://freedesktop.org
+LightDM,L,N,SS,Lockscreen-Security-Authenticate-Customize,https://github.com
+Lighthouse,W-M-L,L,OD,Performance-WebDev-Monitor-Calculate,https://chrome.com
+Limbo PC Emulator,A,N,MC,VM-Emulation-Simulate-Deploy,https://github.com
+LinkedIn,W-A-I-M-L,C,CT,Profile-Networking-Publish-Message,https://linkedin.com
+Lirum Device Info Lite,I,N,SS,Hardware-Diagnostics-Monitor-Export,https://apple.com
+Listmonk,W-A-I-M-L,S,CT,Newsletter-Email-Schedule-Publish,https://listmonk.app/
+LiveKit Meet,W-A-I-M-L,S,CT,Meeting-WebRTC-Call-Broadcast,https://livekit.io
+LMArena,W-A-I-M-L,O,OD,Model-Benchmarking-Simulate-Filter,https://arena.ai/
+LMMS,W-M-L,N,MC,DAW-Music-Author-Export,https://lmms.io
+LocalSend,W-A-I-M-L,N,CT,File-LocalTransfer-Upload-Sync,https://localsend.org
+Lockdown Privacy,I-M,N,SS,Firewall-Privacy-Filter-Monitor,https://lockdownprivacy.com
+Logseq,W-A-I-M-L,L,OD,Outliner-KnowledgeBase-Author-Group,https://logseq.com
+Looker Studio,W-A-I-M-L,C,OD,Dashboard-BusinessIntelligence-Visualize-Filter,https://google.com
+LosslessCut,W-M-L,N,MC,Video-Editing-Trim-Export,https://mifi.no
+LSP Plugins,L-W,P,MC,Plugin-Audio-Edit-Integrate,https://lsp-plug.in
+LuckyBackup,L,N,SS,File-Backup-Sync-Backup,https://sourceforge.net
+LuLu,M,N,SS,Firewall-Security-Monitor-Filter,https://objective-see.org
+Lutris,L,N,OD,Game-Launcher-Deploy-Group,https://lutris.net
+lxqt-policykit,L,N,SS,Privilege-Security-Authenticate-Monitor,https://github.com
+Lynis,W-M-L,N,SS,Audit-Security-Monitor-Calculate,https://cisofy.com
+magicpin,A-I,N,CT,Voucher-LocalDeals-Shop-Pay,https://magicpin.in
+Magnus,L,N,OD,Screen-Accessibility-Visualize-Customize,https://github.com
+Maildrop,W-A-I-M-L,O,CT,Inbox-Privacy-Message-Clean,https://maildrop.cc/
+MakeMyTrip,W-A-I-M-L,C,CT,Flight-Travel-Book-Pay,https://makemytrip.com
+Manuskript,W-M-L,P,MC,Manuscript-Writing-Author-Group,https://theologeek.ch
+Markor,A,N,MC,Markdown-NoteTaking-Author-Format,https://gsantner.net
+Mastodon,W-A-I-M-L,S,CT,Post-Fediverse-Publish-Subscribe,https://joinmastodon.org
+mat2,L,N,SS,Metadata-Privacy-Clean-Export,https://0xacab.org
+Material Files,A,N,OD,File-Storage-Group-Search,https://github.com
+Matomo Tag Manager,W-A-I-M-L,S,SS,Tag-Analytics-Automate-Deploy,https://matomo.org
+MDN Curriculum,W-A-I-M-L,O,OD,Curriculum-WebDev-Search-Track,https://mozilla.org
+MDN Web Docs,W-A-I-M-L,O,OD,Documentation-WebDev-Search-Filter,https://developer.mozilla.org/
+Medium,W-A-I-M-L,C,OD,Article-Publishing-Author-Publish,https://medium.com
+MedTimer,A,N,OD,Medication-Health-Schedule-Log,https://github.com
+MedusaJS,W-A-I-M-L,S,CT,Storefront-Ecommerce-Shop-Integrate,https://medusajs.com/
+Meld,W-M-L,N,MC,Text-Development-Edit-Merge,https://meldmerge.org
+Mergely,W-A-I-M-L,L,MC,Text-Development-Edit-Merge,https://www.mergely.com/
+Meta Business Suite,W-A-I-M-L,C,CT,Page-Socialmedia-Schedule-Visualize,https://facebook.com
+Metabase,W-A-I-M-L,S,OD,Dashboard-BusinessIntelligence-Visualize-Filter,https://metabase.com
+Method Draw,W-A-I-M-L,L,MC,SVG-Design-Draw-Export,https://editor.method.ac/
+Microsoft Designer,W-A-I-M-L,C,MC,Graphic-Design-Generate-Edit,https://microsoft.com
+Minikube,W-M-L,P,SS,Cluster-Kubernetes-Simulate-Deploy,https://k8s.io
+miniPaint,W-A-I-M-L,L,MC,Image-Design-Edit-Draw,https://viliusle.github.io/miniPaint/
+MiroTalk C2C,W-A-I-M-L,S,CT,Call-WebRTC-Call-Message,https://mirotalk.com
+MiroTalk P2P,W-A-I-M-L,S,CT,Meeting-WebRTC-Call-Broadcast,https://p2p.mirotalk.com/
+Mist,M,N,SS,Firmware-macOS-Upload-Deploy,https://github.com
+MIT OpenCourseWare,W-A-I-M-L,O,OD,Course-Education-Search-Export,https://ocw.mit.edu/
+Mixkit,W-A-I-M-L,O,OD,Video-Stock-Search-Export,https://mixkit.co
+mkcert,W-M-L,N,SS,Certificate-TLS-Generate-Encrypt,https://github.com
+Mobius Sync,I,N,SS,File-P2PSync-Sync-Backup,https://mobiussync.com
+Monica,W-A-I-M-L,S,OD,Contact-Relationships-Log-Schedule,https://monicahq.com
+Monkeytype,W-A-I-M-L,L,MC,Typing-SpeedTraining-Simulate-Track,https://monkeytype.com
+Moonlight,W-A-I-M-L,N,CT,Desktop-RemoteAccess-Stream-Simulate,https://moonlight-stream.org
+MOTIS,W-M-L,S,OD,Transit-Mobility-Calculate-Integrate,https://github.com/motis-project/motis
+Motrix,W-M-L,P,CI,Download-FileTransfer-Upload-Automate,https://motrix.app
+Mozhi,W-A-I-M-L,S,MC,Text-Translation-Convert-Filter,https://codeberg.org/aryak/mozhi
+Mp3tag,W-M,P,OD,Metadata-Audio-Tag-Edit,https://mp3tag.de
+mpv,W-M-L,P,OD,Video-MediaPlayer-Stream-Format,https://mpv.io
+mpv-android,A,N,OD,Video-MediaPlayer-Stream-Format,https://github.com
+mpvKt,A,N,OD,Video-MediaPlayer-Stream-Format,https://github.com
+MSYS2,W,P,SS,Toolchain-Linux-Simulate-Deploy,https://msys2.org
+MusicBrainz Picard,W-M-L,N,OD,Metadata-Audio-Tag-Group,https://musicbrainz.org
+musl libc,L,N,SS,Library-Linux-Integrate-Compile,https://libc.org
+Musopen,W-A-I-M-L,O,OD,Classical-Music-Search-Export,https://musopen.org/
+MX Boot Options,L,B,SS,Bootloader-Firmware-Deploy-Customize,
+MX Boot Repair,L,B,SS,System-Recovery-Clean-Deploy,
+MX Cleanup,L,B,SS,Storage-Cleaner-Clean-Monitor,
+MX Conky,L,N,OD,Widget-Customization-Visualize-Monitor,https://mxlinux.org
+MX Date and Time,L,B,SS,Clock-System-Schedule-Sync,
+MX Deb Installer,L,B,SS,DEB-PackageManager-Deploy-Authenticate,
+MX Disk Manager,L,B,SS,Disk-Storage-Group-Sync,
+MX Fix GPG Keys,L,B,SS,Key-PackageManager-Authenticate-Clean,
+MX Format USB,L,B,SS,Drive-FileSystem-Format-Clean,
+MX Locale,L,B,SS,Keyboard-Localization-Format-Customize,
+MX Network Assistant,L,B,SS,Connection-Networking-Monitor-Clean,
+MX Package Installer,L,B,SS,Package-PackageManager-Search-Deploy,
+MX Quick System Info,L,B,SS,Hardware-Diagnostics-Monitor-Export,
+MX Remaster,L,B,SS,ISO-Deployment-Deploy-Compress,
+MX Repo Manager,L,B,SS,Repository-PackageManager-Filter-Sync,
+MX Snapshot,L,B,SS,ISO-Backup-Backup-Deploy,
+MX Tools,L,B,OD,Utility-System-Search-Group,
+MX Tweaks,L,B,SS,Configuration-Customization-Customize-Monitor,
+MX UEFI Manager,L,B,SS,Bootloader-UEFI-Deploy-Backup,
+MX User Installed Packages,L,B,OD,Package-Diagnostics-Export-Filter,
+MX User Manager,L,B,SS,Profile-Security-Isolate-Authenticate,
+n8n,W-M-L,S,SS,Workflow-Automation-Automate-Integrate,https://n8n.io
+Namecheap,W-A-I-M-L,C,CT,Domain-WebHosting-Shop-Assign,https://namecheap.com
+Namma Yatri,A-I,N,CT,Ride-Mobility-Book-Pay,https://nammayatri.in/
+NAPS2,W-M-L,P,CI,Document-Scanning-Scan-Export,https://naps2.com
+NASA WorldWind,W-A-I-M-L,L,OD,Globe-Geospatial-Visualize-Simulate,https://nasa.gov
+National Train Enquiry System,A-I,N,OD,Train-Transit-Track-Search,https://indianrail.gov.in
+needrestart,L,N,SS,Daemon-System-Monitor-Deploy,https://github.com
+NetBird,W-A-I-M-L,S,SS,MeshVPN-Networking-Encrypt-Authenticate,https://netbird.io
+Netdata,W-M-L,S,SS,Telemetry-Monitoring-Monitor-Visualize,https://netdata.cloud
+Network Analyzer,A-I,N,SS,Packet-Networking-Monitor-Calculate,https://techet.net
+Nextcloud,W-A-I-M-L,S,SS,Cloud-Productivity-Sync-Collaborate,https://nextcloud.com
+Nextcloud Calendar,W-A-I-M-L,S,OD,Event-Scheduling-Schedule-Sync,https://nextcloud.com
+Nextcloud Contacts,W-A-I-M-L,S,OD,Contact-AddressBook-Group-Sync,https://nextcloud.com
+nftables,L,B,SS,Firewall-Networking-Filter-Monitor,
+Ninja,W-M-L,N,SS,Build-Compilation-Automate-Deploy,https://ninja-build.org
+NixOS,L,N,SS,OS-Declarative-Deploy-Sync,https://nixos.org
+Node-RED,W-M-L,S,SS,Workflow-IoT-Automate-Integrate,https://nodered.org
+Nodejs,W-M-L,N,SS,Runtime-Backend-Deploy-Automate,https://nodejs.org
+NormCap,W-M-L,P,CI,OCR-ScreenCapture-Scrape-Export,https://github.io
+NotebookLM,W-A-I-M-L,C,OD,Source-Research-Summarize-Author,https://google.com
+Notepad++,W,P,MC,Code-TextEditor-Author-Edit,https://notepad-plus-plus.org
+Notesnook,W-A-I-M-L,C,MC,Note-Privacy-Author-Encrypt,https://notesnook.com
+nvm,M-L,N,SS,NodeJS-VersionManager-Deploy-Automate,https://github.com
+nvm-windows,W,P,SS,NodeJS-VersionManager-Deploy-Automate,https://github.com
+OBS Studio,W-M-L,P,CI,Video-ScreenCapture-Record-Broadcast,https://obsproject.com
+Obtainium,A,N,SS,APK-PackageManager-Search-Deploy,https://github.com
+OCRmyPDF,W-M-L,N,CI,OCR-PDF-Scrape-Convert,https://github.com
+Odin4,L,N,SS,Firmware-Samsung-Deploy-Backup,https://github.com
+Ola,A-I,N,CT,Ride-Mobility-Book-Pay,https://olacabs.com
+Ollama,W-M-L,N,SS,LLM-AI-Deploy-Simulate,https://ollama.com
+OLX,A-I,N,CT,Classified-Marketplace-Shop-Message,https://olx.in
+Onboard,L,N,MC,Keyboard-Accessibility-Author-Customize,https://launchpad.net
+ONDC,W-A-I-M-L,O,CT,Catalog-Ecommerce-Shop-Pay,https://ondc.org
+OnionShare,W-M-L,N,CT,File-Privacy-Publish-Encrypt,https://onionshare.org
+OnyX,M,N,SS,Maintenance-Cleaner-Clean-Monitor,https://titanium-software.fr
+Open Camera,A,N,CI,Photo-Photography-Record-Format,https://opencamera.org.uk
+Open Library,W-A-I-M-L,O,OD,Book-Education-Search-Bookmark,https://openlibrary.org
+Open Video Downloader,W-M-L,P,CI,Video-Downloader-Convert-Export,https://github.com
+Open-Meteo,W-A-I-M-L,O,OD,Forecast-Weather-Search-Integrate,https://open-meteo.com
+OpenArena,W-M-L,L,MC,Game-WebAssembly-Simulate-Collaborate,https://openarena.ws
+OpenCut,W-A-I-M-L,L,MC,Video-Editing-Edit-Trim,https://github.com/opencut-app/opencut
+OpenJDK 21,W-M-L,N,MC,Java-Programming-Simulate-Deploy,https://openjdk.org
+OpenKeychain,A,N,SS,Key-Security-Encrypt-Authenticate,https://openkeychain.org
+OpenLearn,W-A-I-M-L,O,OD,Course-Education-Search-Subscribe,https://open.edu
+OpenMTP,M,N,CT,File-AndroidTransfer-Upload-Sync,https://ganeshrvel.com
+OpenReel,W-A-I-M-L,C,CI,Video-Production-Record-Edit,https://www.openreel.com/
+OpenSnitch,L,N,SS,Firewall-Privacy-Monitor-Filter,https://github.com
+OpenSource Toolkit,W-A-I-M-L,L,MC,Utility-DeveloperTools-Convert-Generate,https://opensourcetoolkit.com/
+OpenSource Toolkit VCF,W-A-I-M-L,L,MC,Contact-AddressBook-Convert-Edit,https://opensourcetoolkit.com
+OpenSpeedTest,W-A-I-M-L,S,SS,Bandwidth-Networking-Monitor-Calculate,https://openspeedtest.com/
+OpenSSL,W-M-L,P,SS,TLS-Cryptography-Encrypt-Authenticate,https://openssl.org
+OpenStreetMap,W-A-I-M-L,O,OD,Map-Geospatial-Search-Edit,https://openstreetmap.org
+Openverse,W-A-I-M-L,O,OD,Media-Commons-Search-Filter,https://openverse.org/
+OpenWebStart,W-M-L,P,MC,Java-Legacy-Simulate-Deploy,https://openwebstart.com
+OPNsense,L,S,SS,Firewall-Networking-Filter-Monitor,https://opnsense.org
+Orange Data Mining,W-M-L,P,OD,Pipeline-MachineLearning-Visualize-Calculate,https://orangedatamining.com
+Organic Maps,A-I,N,OD,Map-Navigation-Search-Track,https://organicmaps.app
+Orion,I-M,N,OD,Webpage-Browser-Search-Encrypt,https://kagi.com
+OSDCloud,W,P,SS,OS-Deployment-Deploy-Automate,https://osdcloud.com
+Oshadhi,W-A-I-M-L,O,OD,Herb-Phytochemistry-Search-Filter,https://neist.res.in/osadhi/
+OsmAnd,A-I,N,OD,Map-Navigation-Search-Track,https://osmand.net
+OSPOS,W-A-I-M-L,S,CT,Sale-Retail-Transact-Track,https://github.com/opensourcepos/opensourcepos
+OSS Dict,A-I,N,OD,Word-Dictionary-Search-Filter,https://github.com
+OSS Document Scanner,A-I,N,CI,Document-Scanning-Scan-Export,https://github.com
+Outplayer,I,N,OD,Video-MediaPlayer-Stream-Format,https://outplayer.app
+PageSpeed Insights,W-A-I-M-L,O,OD,Performance-WebDev-Monitor-Calculate,https://web.dev
+Pandoc,W-M-L,P,MC,Document-Publishing-Convert-Format,https://pandoc.org
+Pandoc WASM,W-A-I-M-L,L,MC,Document-Publishing-Convert-Format,https://pandoc.org/
+Patreon,W-A-I-M-L,C,CT,Membership-CreatorEconomy-Pay-Subscribe,https://patreon.com
+PDF Arranger,W-L,P,MC,PDF-Documents-Edit-Merge,https://github.com
+Peace Equalizer,W,N,MC,Equalizer-Audio-Edit-Customize,https://sourceforge.net
+Pearcleaner,M,N,SS,Application-Cleaner-Clean-Monitor,https://github.com
+Penpot,W-A-I-M-L,C,MC,Prototype-UIDesign-Draw-Collaborate,https://penpot.app
+Perchance AI,W-A-I-M-L,O,MC,Image-Design-Generate-Export,https://perchance.org/ai-text-to-image-generator
+Perplexity,W-A-I-M-L,C,OD,Query-Research-Search-Summarize,https://perplexity.ai
+Pexels,W-A-I-M-L,O,OD,Photo-Stock-Search-Export,https://pexels.com
+PG Everywhere,I,N,SS,Key-Security-Encrypt-Authenticate,https://pgeverywhere.com
+PGlite,W-A-I-M-L,L,OD,Postgres-Database-Simulate-Sync,https://pglite.dev/
+Photopea,W-A-I-M-L,L,MC,Image-Design-Edit-Draw,https://photopea.com
+Pinta,W-M-L,P,MC,Image-Design-Edit-Draw,https://pinta-project.com
+Pinterest,W-A-I-M-L,C,OD,Image-Inspiration-Bookmark-Group,https://pinterest.com
+Piped,W-A-I-M-L,S,OD,Video-Privacy-Search-Subscribe,https://piped.kavin.rocks/
+Pixabay,W-A-I-M-L,O,OD,Media-Stock-Search-Export,https://pixabay.com
+Pixelfed,W-A-I-M-L,S,CT,Photo-Fediverse-Publish-Subscribe,https://pixelfed.org/
+Playnite,W,P,OD,Game-Launcher-Group-Search,https://playnite.link
+Playwright,W-M-L,N,SS,Browser-Automation-Automate-Simulate,https://playwright.dev
+PM2,W-M-L,N,SS,Process-NodeJS-Monitor-Automate,https://keymetrics.io
+PocketBase,W-M-L,S,SS,Backend-Database-Authenticate-Sync,https://pocketbase.io/
+PocketPal AI,A-I,N,MC,LLM-AI-Generate-Simulate,https://github.com
+Podman,W-M-L,N,SS,Container-DevOps-Deploy-Monitor,https://podman.io/
+Podman Desktop,W-M-L,N,SS,Container-DevOps-Deploy-Monitor,https://podman-desktop.io
+PortableAppscom Platform,W,P,OD,Launcher-PortableApps-Group-Search,https://portableapps.com
+Postgresapp,M,N,OD,Database-Backend-Filter-Calculate,https://postgresapp.com
+PostgreSQL,W-M-L,N,OD,Database-Backend-Filter-Calculate,https://postgresql.org
+Postiz,W-A-I-M-L,S,CT,Post-Socialmedia-Schedule-Publish,https://postiz.com/
+PramukhIME,W-A-I-M-L,L,MC,Script-IndicTyping-Author-Convert,https://www.pramukhime.com/
+PrivateBin,W-A-I-M-L,S,CT,Paste-Privacy-Encrypt-Publish,https://privatebin.info/
+Process Explorer,W,P,SS,Process-Diagnostics-Monitor-Filter,https://microsoft.com
+ProducerAI,W-A-I-M-L,C,MC,Song-Music-Generate-Publish,https://www.flowmusic.app/producer_ai
+Project Gutenberg,W-A-I-M-L,O,OD,Book-Literature-Search-Export,https://gutenberg.org
+ProtectedText,W-A-I-M-L,C,MC,Note-Privacy-Author-Encrypt,https://www.protectedtext.com/
+Proto,W-M-L,N,SS,Toolchain-VersionManager-Deploy-Automate,https://moonrepo.dev
+Proton VPN,W-A-I-M-L,N,SS,VPN-Privacy-Encrypt-Authenticate,https://protonvpn.com
+Proxmox VE,L,S,SS,Hypervisor-Virtualization-Deploy-Monitor,https://proxmox.com
+Publii,W-M-L,N,MC,Website-StaticSite-Author-Publish,https://getpublii.com
+Puddletag,W-M-L,N,OD,Metadata-Audio-Tag-Edit,https://puddletag.net
+Pydroid 3,A,N,MC,Python-Programming-Author-Simulate,https://google.com
+PyScript,W-A-I-M-L,L,MC,Python-WebDev-Author-Simulate,https://pyscript.net
+Python 3,W-M-L,N,MC,Script-Programming-Author-Automate,https://python.org
+python3-dev,L,N,MC,Python-Development-Integrate-Compile,https://python.org
+python3-pip,L,N,SS,Package-Python-Deploy-Sync,https://pypa.io
+python3-tk,L,N,MC,GUI-Tkinter-Draw-Simulate,https://python.org
+python3-uno,L,N,MC,Office-Automation-Automate-Integrate,https://libreoffice.org
+python3-venv,L,N,SS,Environment-Python-Isolate-Deploy,https://python.org
+Qalculate,W-M-L,N,MC,Expression-Mathematics-Calculate-Convert,https://github.io
+qBittorrent,W-M-L,P,CI,Torrent-FileSharing-Upload-Group,https://qbittorrent.org
+QEMU,W-M-L,P,MC,VM-Emulation-Simulate-Deploy,https://qemu.org
+QPDF,W-M-L,P,MC,PDF-Documents-Edit-Encrypt,https://github.com
+qttools5-dev-tools,L,N,MC,GUI-Qt-Format-Compile,https://qt.io
+Quillpad,A,N,MC,Note-Markdown-Author-Group,https://github.com
+Rainmeter,W,N,OD,Widget-Customization-Visualize-Monitor,https://rainmeter.net
+RawTherapee,W-M-L,N,MC,RAW-Photography-Edit-Export,https://rawtherapee.com
+Raycast,M,N,OD,Launcher-Productivity-Search-Automate,https://raycast.com
+rclone,W-M-L,P,SS,File-CloudStorage-Sync-Backup,https://rclone.org
+Rclone Browser,W-M-L,P,SS,File-CloudStorage-Sync-Backup,https://github.com
+rclone Web GUI,W-M-L,S,SS,File-CloudStorage-Sync-Backup,https://rclone.org
+Readest,W-A-I-M-L,N,OD,Ebook-Reading-Search-Sync,https://readest.com
+Real-ESRGAN ncnn Vulkan,W-M-L,P,MC,Image-Upscaling-Generate-Export,https://github.com
+Real-ESRGAN WebGPU,W-M-L,L,MC,Image-Upscaling-Generate-Export,https://chino.icu
+Rectangle,M,N,OD,Window-Multitasking-Group-Format,https://rectangleapp.com
+Redcliffe Labs,A-I,N,CT,LabTest-Diagnostics-Book-Export,https://redcliffelabs.com
+Reddit,W-A-I-M-L,C,CT,Forum-Community-Publish-Subscribe,https://reddit.com
+Redis,W-M-L,S,SS,Cache-Database-Sync-Monitor,https://redis.io
+Regex101,W-A-I-M-L,L,MC,Regex-Development-Simulate-Filter,https://regex101.com/
+rembg,W-M-L,P,MC,Image-Photography-Clean-Export,https://github.com
+Remotion,W-M-L,N,MC,Video-React-Author-Export,https://remotion.dev
+Rescuezilla,W-L,P,SS,Disk-Backup-Backup-Deploy,https://rescuezilla.com
+Restic,W-M-L,N,SS,Snapshot-Backup-Backup-Encrypt,https://restic.net
+Rethink DNS,A,N,SS,Firewall-Security-Monitor-VPN-Filter,https://rethinkdns.com
+Retro Music Player,A,N,OD,Audio-Music-Group-Filter,https://retromusic.app
+RetroArch,W-A-I-M-L,N,MC,Emulator-Gaming-Simulate-Group,https://retroarch.com
+Return YouTube Dislike,W-M-L,O,OD,Rating-Analytics-Visualize-Integrate,https://returnyoutubedislike.com/
+Riseup,W-A-I-M-L,C,CT,Email-Privacy-Message-Encrypt,https://riseup.net
+RiseupVPN,W-A-M-L,N,SS,VPN-Privacy-Encrypt-Authenticate,https://riseup.net
+rkhunter,L,N,SS,Rootkit-Security-Scan-Monitor,https://sourceforge.net
+Rofi,L,N,OD,Launcher-Productivity-Search-Group,https://github.com
+Rome2Rio,W-A-I-M-L,O,OD,Route-Travel-Search-Calculate,https://rome2rio.com
+RootlessJamesDSP,A,N,MC,Audio-Equalizer-Edit-Customize,https://github.com
+Round Sync,A,N,SS,Cloud-Storage-Sync-Backup,https://github.com
+Rufus,W,P,SS,ISO-BootableUSB-Export-Deploy,https://rufus.ie
+Runestone,I,N,MC,Code-Development-Author-Edit,https://runestone.app
+Saber Handwritten Notes,W-A-I-M-L,N,MC,Handwriting-NoteTaking-Draw-Sync,https://hanney.org
+Safe Eyes,L,N,OD,Break-Health-Schedule-Track,https://github.io
+Saleor,W-A-I-M-L,S,CT,Storefront-Ecommerce-Shop-Integrate,https://saleor.io/
+Samba,W-M-L,N,CT,Share-SMB-Sync-Upload,https://samba.org
+SambaLite,A,N,CT,Share-SMB-Sync-Upload,https://github.com
+Sameer,A-I,N,OD,AQI-Environment-Monitor-Visualize,https://cpcb.nic.in
+Samloader,W-M-L,N,CI,Firmware-Samsung-Upload-Decrypt,https://github.com
+Sandboxie-Plus,W,P,SS,Sandbox-Security-Isolate-Authenticate,https://sandboxie-plus.com
+Scoop,W,P,SS,Package-PackageManager-Search-Deploy,https://scoop.sh
+Scrambled Exif,A,N,SS,Metadata-Privacy-Clean-Export,https://gitlab.com
+Scrapling,W-M-L,N,CI,Webpage-Webscraping-Scrape-Filter,https://github.com
+Scrapy,W-M-L,N,CI,Webpage-Webscraping-Scrape-Export,https://scrapy.org
+scrcpy,W-M-L,P,CT,Screen-Android-Stream-Simulate,https://github.com
+SculptGL,W-A-I-M-L,L,MC,Mesh-3D-Draw-Export,https://stephaneginier.com/sculptgl/
+SD Maid 2 SE,A,N,SS,Storage-Cleaner-Clean-Monitor,https://github.com
+Seal,A,N,CI,Video-Downloader-Convert-Export,https://github.com
+SearXNG,W-A-I-M-L,S,OD,Query-Privacy-Search-Filter,https://searxng.org/
+Shelter,A,N,SS,WorkProfile-Privacy-Isolate-Authenticate,https://angry.im
+Shizuku,A,N,SS,Privilege-System-Authenticate-Integrate,https://rikka.app
+Shlink,W-A-I-M-L,S,OD,Link-URLShortener-Track-Redirect,https://shlink.io/
+Shotcut,W-M-L,P,MC,Video-Editing-Edit-Convert,https://shotcut.org
+Shutter Encoder,W-M-L,P,MC,Media-Video-Convert-Compress,https://shutterencoder.com
+SideStore,I,N,SS,IPA-PackageManager-Deploy-Authenticate,https://sidestore.io
+Signal,W-A-I-M-L,N,CT,Message-Privacy-Message-Call,https://signal.org
+SilverBullet,W-A-I-M-L,S,OD,Markdown-KnowledgeBase-Author-Group,https://silverbullet.md/
+Simple Sticky Notes,W,N,MC,Note-Writing-Author-Group,https://simplestickynotes.com
+simplewall,W,P,SS,Firewall-Security-Monitor-Filter,https://henrypp.org
+SimplyTranslate,W-A-I-M-L,S,MC,Text-Translation-Convert-Filter,https://codeberg.org
+SingleFile,W-A-M-L,L,CI,Webpage-Archiving-Export-Compress,https://github.com
+SiriKali,W-M-L,P,SS,Vault-Encryption-Encrypt-Group,https://github.io
+SiteOne Crawler,W-M-L,N,CI,Website-SEO-Scrape-Monitor,https://siteone.io
+SmashKartsio,W-A-I-M-L,O,MC,Game-Multiplayer-Simulate-Collaborate,https://smashkarts.io
+SMPlayer,W-L,P,OD,Video-MediaPlayer-Stream-Format,https://smplayer.info
+Snappy Driver Installer Origin,W,P,SS,Driver-Hardware-Deploy-Backup,https://delahoy.com
+Social Blade,W-A-I-M-L,O,OD,Creator-Analytics-Track-Visualize,https://socialblade.com
+Soovle,W-A-I-M-L,O,OD,Keyword-SEO-Search-Export,https://www.seo.com/soovle/
+SoundConverter,L,N,MC,Audio-Music-Convert-Compress,https://soundconverter.org
+SoundTools,W-A-I-M-L,L,MC,Audio-Production-Edit-Convert,https://soundtools.io/
+SpeedCrunch Portable,W,P,MC,Expression-Mathematics-Calculate-Convert,https://bitbucket.io
+Speedtest by Ookla,W-A-I-M-L,O,SS,Bandwidth-Networking-Monitor-Calculate,https://speedtest.net
+Spline,W-M-L,C,MC,3D-Design-Draw-Simulate,https://spline.design
+Spotify,W-A-I-M-L,C,OD,Music-Streaming-Search-Subscribe,https://spotify.com
+Spotube,W-A-I-M-L,N,OD,Music-Streaming-Search-Subscribe,https://spotube.org
+Sqlime,W-A-I-M-L,L,OD,SQLite-Database-Simulate-Visualize,https://sqlime.org/
+SQLite-Wasm,W-A-I-M-L,L,OD,SQLite-Database-Simulate-Export,https://sqlite.org
+SQLite3,W-A-I-M-L,N,OD,Database-Storage-Filter-Calculate,https://sqlite.org
+SQLite3-wasm,W-A-I-M-L,L,OD,SQLite-Database-Simulate-Export,https://sqlite.org/wasm
+Squoosh,W-A-I-M-L,L,MC,Image-Optimization-Compress-Convert,https://squoosh.app
+Stacer,L,N,SS,System-Cleaner-Clean-Monitor,https://github.com
+Stack Overflow,W-A-I-M-L,O,OD,Question-Programming-Search-Publish,https://stackoverflow.com
+StackEdit,W-A-I-M-L,L,MC,Markdown-Writing-Author-Sync,https://stackedit.io/
+Stats,M,N,SS,System-Diagnostics-Monitor-Visualize,https://github.com
+Stellarium Web,W-A-I-M-L,O,OD,Sky-Astronomy-Visualize-Search,https://stellarium.com/
+Stirling-PDF,W-A-I-M-L,S,MC,PDF-Documents-Edit-Merge,https://stirlingpdf.com
+Stitch by Google,W-A-I-M-L,C,MC,UI-Design-Generate-Export,https://stitch.google.com/
+Stow,A,N,SS,Backup-Storage-Backup-Encrypt,https://github.com
+Streamlit,W-M-L,S,MC,Dashboard-DataScience-Visualize-Deploy,https://streamlit.io
+Streamripper,W-L,P,CI,Audio-RadioStream-Record-Export,https://sourceforge.net
+Stretchly,W-M-L,P,OD,Break-Health-Schedule-Track,https://hovancik.net
+Stubby,W-M-L,N,SS,DNS-Networking-Encrypt-Filter,https://dnsprivacy.org
+Substack,W-A-I-M-L,C,CT,Newsletter-Publishing-Author-Subscribe,https://substack.com
+Subtitle Edit,W-L,P,MC,Subtitle-Video-Edit-Sync,https://nikse.dk
+Subtitle Edit Web,W-A-I-M-L,L,MC,Subtitle-Video-Edit-Sync,https://www.nikse.dk/subtitleedit/online
+Super Productivity,W-A-I-M-L,L,OD,Task-Productivity-Schedule-Track,https://super-productivity.com
+SuperTuxKart,W-A-M-L,N,MC,Game-Racing-Simulate-Collaborate,https://supertuxkart.net
+Suricata,W-M-L,N,SS,IDS-Networking-Monitor-Filter,https://suricata.io
+SvelteKit,W-M-L,N,MC,Framework-WebDev-Author-Deploy,https://svelte.dev
+SVGOMG,W-A-I-M-L,L,MC,SVG-Optimization-Compress-Clean,https://svgomg.net/
+Sweet Home 3D,W-M-L,P,MC,Floorplan-Architecture-Draw-Visualize,https://sweethome3d.com
+Sweet Home 3D JS Online,W-A-I-M-L,O,MC,Floorplan-Architecture-Draw-Visualize,https://www.sweethome3d.com/
+Synaptic Package Manager,L,N,SS,Package-PackageManager-Search-Deploy,https://nongnu.org
+Syncthing,W-A-M-L,S,SS,File-P2PSync-Sync-Backup,https://syncthing.net
+Syncthing-Fork,A,N,SS,File-P2PSync-Sync-Backup,https://github.com
+Sysinternals Suite,W,P,SS,Process-Diagnostics-Monitor-Clean,https://microsoft.com
+Tabula,W-M-L,S,CI,Table-PDF-Scrape-Export,https://tabula.technology
+Tata 1mg,W-A-I-M-L,C,CT,Medicine-Healthcare-Shop-Pay,https://1mg.com
+Televizo,A-I,N,OD,Stream-IPTV-Search-Group,https://televizo.net
+Temp Mail,W-A-I-M-L,O,CT,Inbox-Privacy-Message-Clean,https://temp-mail.org
+Termux,A,N,SS,Terminal-Linux-Author-Automate,https://termux.dev
+Termux API,A,N,SS,Hardware-Android-Integrate-Automate,https://github.com
+Termux Boot,A,N,SS,Script-Automation-Automate-Deploy,https://github.com
+Termux X11,A,N,SS,Display-Linux-Simulate-Integrate,https://github.com
+The Marvellous Suspender,W-M-L,L,SS,Tab-Browser-Clean-Automate,https://github.com
+Threejs Editor,W-M-L,L,MC,Scene-3D-Draw-Simulate,https://threejs.org
+ThumbsUptv,W-A-I-M-L,O,MC,Thumbnail-YouTube-Simulate-Visualize,https://thumbsup.tv
+Thunar File Manager,L,N,OD,File-Storage-Group-Search,https://xfce.org
+Thunderbird,W-A-M-L,N,CT,Email-Messaging-Message-Filter,https://thunderbird.net
+Timeshift,L,N,SS,Snapshot-Backup-Backup-Deploy,https://github.com
+Tiny Helpers,W-A-I-M-L,O,OD,Tool-Development-Search-Filter,https://tiny-helpers.dev/
+TinyImageKit,W-A-I-M-L,L,MC,Image-Optimization-Compress-Convert,https://tinyimagekit.com/
+TKDL,W-A-I-M-L,O,OD,Formulation-TraditionalMedicine-Search-Filter,https://tkdl.res.in
+tmpfs,L,B,SS,Memory-FileSystem-Store-Clean,
+Transitous,W-A-I-M-L,O,OD,Transit-Mobility-Search-Calculate,https://transitous.org/
+TrueNAS SCALE,L,S,SS,NAS-Storage-Sync-Backup,https://truenas.com
+Trustroots,W-A-I-M-L,C,CT,Hospitality-Travel-Message-Book,https://www.trustroots.org/
+Twenty,W-A-I-M-L,S,OD,Customer-CRM-Group-Track,https://twenty.com/
+Twine,W-A-I-M-L,L,MC,Story-InteractiveFiction-Author-Publish,https://twinery.org
+Uber,A-I,N,CT,Ride-Mobility-Book-Pay,https://uber.com
+uBlock Origin,W-M-L,L,SS,Ad-ContentBlocker-Filter-Clean,https://ublockorigin.com
+UCRT64 Runtime,W,P,SS,Runtime-MSYS2-Simulate-Deploy,https://msys2.org
+ufw,L,N,SS,Firewall-Security-Monitor-Filter,https://launchpad.net
+Ultimate Vocal Remover,W-M-L,P,MC,Audio-Music-Trim-Export,https://ultimatevocalremover.com
+Umami,W-A-I-M-L,S,OD,Traffic-Analytics-Track-Visualize,https://umami.is/
+unattended-upgrades,L,N,SS,Package-Security-Sync-Deploy,https://github.com
+uniCenta oPOS,W-M-L,N,CT,Sale-Retail-Transact-Track,https://unicenta.com/
+UniGetUI,W,P,SS,Package-PackageManager-Search-Deploy,https://marticliment.com
+Unison,W-M-L,P,SS,File-P2PSync-Sync-Backup,https://upenn.edu
+Unitto Calculator,A,N,MC,Unit-Mathematics-Calculate-Convert,https://github.com
+Unpaywall,W-M-L,O,OD,Paper-Research-Search-Export,https://unpaywall.org
+USBDeview,W,P,SS,USB-Diagnostics-Monitor-Export,https://nirsoft.net
+USBGuard,L,N,SS,Port-Security-Authenticate-Filter,https://github.io
+UserLAnd,A,N,SS,Linux-Container-Simulate-Deploy,https://userland.tech
+UTM,M,N,MC,VM-Emulation-Simulate-Deploy,https://getutm.app
+UTM SE,I,N,MC,VM-Emulation-Simulate-Deploy,https://getutm.app
+uutils coreutils,W-M-L,P,SS,Utility-Terminal-Author-Automate,https://github.com
+uv,W-M-L,P,SS,Python-PackageManager-Deploy-Automate,https://astral.sh
+Vaultwarden,W-A-I-M-L,S,SS,Password-Security-Encrypt-Authenticate,https://github.com
+vCard Studio,W-M-L,N,OD,Contact-AddressBook-Edit-Convert,https://app.zdechov.net/vcard-studio
+vCommission,W-A-I-M-L,C,CT,Affiliate-Marketing-Track-Pay,https://vcommission.com
+Vectorpea,W-A-I-M-L,L,MC,Vector-Design-Edit-Draw,https://www.vectorpea.com/
+Ventoy,W-L,P,SS,ISO-BootableUSB-Deploy-Group,https://ventoy.net
+VeraCrypt,W-M-L,P,SS,Container-Encryption-Encrypt-Group,https://veracrypt.fr
+Vibe,W-M-L,P,CI,Audio-Transcription-Transcribe-Export,https://github.com
+vidIQ,W-A-I-M-L,C,OD,Channel-YouTubeSEO-Visualize-Search,https://vidiq.com
+Viewstats,W-A-I-M-L,O,OD,Channel-YouTubeAnalytics-Track-Visualize,https://viewstats.com
+Vikunja,W-A-I-M-L,S,OD,Task-Productivity-Schedule-Group,https://vikunja.io/
+Virt-Manager,L,N,SS,VM-Virtualization-Simulate-Deploy,https://virt-manager.org
+VisiData,W-M-L,N,OD,Spreadsheet-Analytics-Filter-Visualize,https://visidata.org
+Vite,W-M-L,N,MC,Bundle-WebDev-Simulate-Deploy,https://vite.dev
+VLC for Mobile,I,N,OD,Video-MediaPlayer-Stream-Format,https://videolan.org
+VLC Media Player,W-M-L,P,OD,Video-MediaPlayer-Stream-Format,https://videolan.org
+VoiceInk,M,N,CI,Audio-Transcription-Transcribe-Export,https://tryvoiceink.com
+VSCodium,W-M-L,P,MC,Code-IDE-Author-Integrate,https://vscodium.com
+Wasmtime,W-M-L,N,MC,WebAssembly-Runtime-Simulate-Deploy,https://wasmtime.dev
+Wavelet,A,N,MC,Equalizer-Audio-Edit-Customize,https://github.io
+Wavemaker Cards,W-A-I-M-L,L,MC,Manuscript-Writing-Author-Group,https://wavemaker.cards/
+Wayback Machine,W-A-I-M-L,O,OD,Webpage-Archive-Search-Track,https://archive.org
+Wazuh,L,S,SS,SIEM-Security-Monitor-Audit,https://wazuh.com
+Web Scraper,W-M-L,L,CI,Webpage-Webscraping-Scrape-Export,https://webscraper.io
+WebADB,W-M-L,L,SS,Android-DeviceDebug-Integrate-Deploy,https://app.webadb.com/
+WebContainers,W-M-L,L,MC,NodeJS-WebDev-Simulate-Deploy,https://webcontainers.io/
+WebLLM,W-A-I-M-L,L,MC,LLM-AI-Generate-Simulate,https://mlc.ai
+WebSockets,W-A-I-M-L,B,CT,Protocol-Networking-Integrate-Broadcast,
+wgcf,W-M-L,N,SS,WARP-WireGuard-Generate-Integrate,https://github.com
+wger,W-A-I-M-L,S,CI,Workout-Fitness-Log-Track,https://wger.de
+WhatsApp,W-A-I-M-L,C,CT,Message-Socialmedia-Message-Call,https://whatsapp.com
+Whisky,M,N,MC,Windows-Emulation-Simulate-Deploy,https://github.com
+Whisper-Web,W-A-I-M-L,L,CI,Audio-Transcription-Transcribe-Export,https://huggingface.co
+Whispercpp,W-M-L,N,CI,Audio-Transcription-Transcribe-Export,https://github.com
+whois,W-M-L,N,OD,Domain-Networking-Search-Filter,https://github.com
+Wick Editor,W-A-I-M-L,L,MC,Animation-GameDev-Draw-Export,https://www.wickeditor.com/
+Wikidict,W-A-I-M-L,O,OD,Word-Dictionary-Search-Filter,https://wiktionary.org
+Wikimedia Commons WISE,W-A-I-M-L,O,OD,Image-Commons-Search-Filter,https://wmcloud.org
+Wikimedia Search Trends,W-A-I-M-L,O,OD,Query-Wikipedia-Visualize-Filter,https://wmcloud.org
+Wikipedia Pageviews,W-A-I-M-L,O,OD,Traffic-Wikipedia-Visualize-Filter,https://pageviews.wmcloud.org/
+Winaero Tweaker,W,P,SS,Configuration-Customization-Customize-Monitor,https://winaerotweaker.com
+Windmill,W-M-L,S,SS,Script-Automation-Automate-Deploy,https://www.windmill.dev/
+Windows Terminal,W,N,SS,Terminal-Windows-Author-Automate,https://github.com
+WinFF,W-M-L,N,MC,Media-Video-Convert-Compress,https://biggmatt.com
+Winlator,A,N,MC,Windows-Emulation-Simulate-Deploy,https://github.com
+WinPython,W,P,MC,Python-DataScience-Author-Simulate,https://github.io
+WireGuard,W-A-I-M-L,N,SS,VPN-Networking-Encrypt-Authenticate,https://wireguard.com
+Wispr Flow,W-A-I-M,C,CI,Speech-Dictation-Transcribe-Author,https://wisprflow.ai
+WiX Toolset,W,N,SS,MSI-Packaging-Deploy-Compress,https://wixtoolset.org
+WizTree,W,P,SS,Disk-Storage-Visualize-Clean,https://diskanalyzer.com
+wmctrl,L,N,OD,Window-Multitasking-Group-Format,https://github.com
+WooCommerce,W-A-I-M-L,S,CT,Store-Ecommerce-Shop-Pay,https://woocommerce.com
+Working Copy,I,N,SS,Git-Development-Sync-Collaborate,https://workingcopyapp.com
+Workrave,W-L,P,OD,Break-Health-Schedule-Track,https://workrave.org
+WriteFreely,W-A-I-M-L,S,MC,Blog-Publishing-Author-Publish,https://writefreely.org/
+WSL2,W,B,SS,Linux-Virtualization-Simulate-Integrate,
+wttrin,W-A-I-M-L,O,OD,Forecast-Weather-Search-Visualize,https://wttr.in
+X,W-A-I-M-L,C,CT,Post-Socialmedia-Publish-Subscribe,https://x.com
+Xfburn,L,N,MC,ISO-OpticalDisc-Export-Format,https://xfce.org
+Xfce About Me,L,B,OD,Profile-AddressBook-Author-Export,
+Xfce Clock,L,B,OD,Alarm-TimeTracking-Schedule-Track,
+Xfce Default Applications,L,B,SS,Handler-System-Assign-Filter,
+Xfce Session and Startup,L,B,SS,Startup-System-Automate-Filter,
+Xfce Settings Manager,L,B,SS,Configuration-System-Customize-Monitor,
+Xfce Task Manager,L,B,SS,Process-Diagnostics-Monitor-Clean,
+Xfce Terminal,L,B,SS,Terminal-Linux-Author-Automate,
+Xfce Timer Plugin,L,B,OD,Timer-TimeTracking-Schedule-Track,
+Xfce Window Manager Tweaks,L,B,OD,Window-Multitasking-Group-Format,
+XnConvert,W-M-L,N,MC,Image-BatchProcessing-Convert-Compress,https://xnview.com
+XnView MP,W-M-L,P,OD,Photo-Gallery-Group-Convert,https://xnview.com
+Xonotic,W-M-L,L,MC,Game-WebAssembly-Simulate-Collaborate,https://xonotic.org
+Xournal++,W-M-L,P,MC,Handwriting-NoteTaking-Draw-Edit,https://github.io
+xsel,L,N,MC,Clipboard-Automation-Export-Integrate,https://github.com
+YouTube,W-A-I-M-L,C,OD,Video-Streaming-Search-Subscribe,https://youtube.com
+YouTube Audio Library,W-A-I-M-L,O,OD,Audio-Music-Search-Filter,https://youtube.com
+YouTube Studio,W-A-I-M-L,C,OD,Channel-Analytics-Visualize-Publish,https://youtube.com
+yt-dlp,W-M-L,N,CI,Video-Downloader-Scrape-Convert,https://github.com
+YTDLnis,A,N,CI,Video-Downloader-Convert-Export,https://ytdlnis.org
+Zeelab Pharmacy,A-I,N,CT,Medicine-Healthcare-Shop-Pay,https://zeelabpharmacy.com
+Zettlr,W-M-L,N,MC,Markdown-AcademicWriting-Author-Format,https://zettlr.com
+Zim,W-M-L,P,OD,Wiki-KnowledgeBase-Author-Group,https://zim-wiki.org
+Zomato,A-I,N,CT,Food-Delivery-Shop-Pay,https://zomato.com
+Zotero,W-A-I-M-L,N,OD,Citation-Research-Group-Sync,https://zotero.org
+Zulip,W-A-I-M-L,C,CT,Thread-TeamChat-Message-Group,https://zulip.com

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SQLite3 CSV-Synced App Directory</title>
+  <script src="https://cdn.jsdelivr.net/npm/sql.js-fts5@1.4.0/dist/sql-wasm.min.js"></script>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --hover:#334155; --bdr:#334155; --txt:#f8fafc; --mut:#94a3b8; --pri:#3b82f6; --ok:#10b981; --err:#ef4444; }
+    * { box-sizing:border-box; margin:0; padding:0; font-family:system-ui,-apple-system,sans-serif; }
+    body { background:var(--bg); color:var(--txt); padding:20px; line-height:1.45; }
+        th:first-child, td:first-child { min-width: 220px; width: 22%; }
+    .url-cell { max-width: 190px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .wrap { max-width:1320px; margin:0 auto; }
+    header, .flex { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+    header { justify-content:space-between; border-bottom:1px solid var(--bdr); padding-bottom:14px; margin-bottom:18px; }
+    h1 { font-size:1.35rem; }
+    .badge { background:var(--pri); font-size:.78rem; padding:2px 10px; border-radius:99px; }
+    .badge.linked { background:var(--ok); color:#022c22; font-weight:700; }
+    button, input, select { background:var(--card); color:var(--txt); border:1px solid var(--bdr); padding:7px 12px; border-radius:6px; font-size:.86rem; }
+    button { cursor:pointer; font-weight:500; transition:.15s; }
+    button:hover { background:var(--hover); }
+    button.pri { background:var(--pri); border-color:var(--pri); }
+    button.pri:hover { background:#2563eb; }
+    button.ok { border-color:var(--ok); color:#6ee7b7; }
+    button.ok:hover { background:#065f46; color:#fff; }
+    button.err { color:#fca5a5; border-color:#7f1d1d; }
+    button.err:hover { background:#7f1d1d; color:#fff; }
+    input, select { background:var(--bg); width:100%; }
+    input:focus, select:focus { outline:none; border-color:var(--pri); }
+    .panel { background:var(--card); padding:14px; border-radius:10px; border:1px solid var(--bdr); margin-bottom:16px; display:grid; gap:10px; align-items:end; }
+    .search-grid { grid-template-columns:2fr repeat(3,1fr) 1.2fr auto; }
+    .crud-grid { grid-template-columns:1.6fr 1fr 1.1fr 1.1fr 2fr 1.8fr auto; }
+    @media (max-width:1024px) { .search-grid, .crud-grid { grid-template-columns:1fr 1fr; } }
+    @media (max-width:540px) { .search-grid, .crud-grid { grid-template-columns:1fr; } }
+    label { display:block; font-size:.72rem; text-transform:uppercase; letter-spacing:.04em; color:var(--mut); font-weight:600; margin-bottom:4px; }
+    .tbl-box { background:var(--card); border-radius:10px; border:1px solid var(--bdr); overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; text-align:left; font-size:.88rem; }
+    th, td { padding:10px 12px; border-bottom:1px solid var(--bdr); }
+    th { background:rgba(15,23,42,.6); color:var(--mut); font-size:.74rem; text-transform:uppercase; cursor:pointer; user-select:none; }
+    th:hover { color:var(--txt); }
+    tr:last-child td { border-bottom:none; }
+    tr:hover td { background:rgba(255,255,255,.02); }
+    a.link { color:var(--txt); text-decoration:none; }
+    a.link:hover { text-decoration:underline; }
+    a.link.web { color:#60a5fa; }
+    .pill { display:inline-block; padding:2px 7px; border-radius:4px; font-size:.74rem; font-weight:600; background:var(--bg); border:1px solid var(--bdr); margin-right:4px; }
+    .kw { cursor:pointer; border-left:3px solid var(--c,#38bdf8); }
+    .kw:hover { border-color:var(--pri); color:#93c5fd; }
+    .act { white-space:nowrap; text-align:right; }
+    .act button { padding:4px 9px; font-size:.76rem; margin-left:4px; }
+    .foot { margin-top:10px; font-size:.78rem; color:var(--mut); justify-content:space-between; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="flex">
+      <h1>SQLite3 App Directory</h1>
+      <span class="badge" id="cnt">0 apps</span>
+      <span class="badge" id="csvBadge" style="background:#334155">Unlinked (Session Only)</span>
+    </div>
+    <div class="flex">
+      <button class="ok" onclick="linkCSV()">Link CSV File</button>
+      <button onclick="reloadLinkedCSV()" id="btnReload" style="display:none" title="Re-read from linked CSV on disk">Reload CSV</button>
+      <button class="pri" onclick="openForm()">+ Add App</button>
+      <button onclick="$('csvIn').click()">Merge CSV</button>
+      <input type="file" id="csvIn" accept=".csv" hidden onchange="mergeCSVFile(event)" />
+      <button onclick="downloadCSV()">Download CSV</button>
+      <button class="err" onclick="resetDB()">Reset</button>
+    </div>
+  </header>
+
+  <div class="panel" id="crudBox" style="display:none">
+    <form id="appForm" class="crud-grid" onsubmit="saveApp(event)">
+      <input type="hidden" id="editId" />
+      <div><label>App Name *</label><input id="fName" placeholder="Photopea" required /></div>
+      <div><label>Platform *</label><input id="fPlat" placeholder="W-A-I-M-L" required /></div>
+      <div><label>Type *</label><select id="fType"></select></div>
+      <div><label>Category *</label><select id="fCat"></select></div>
+      <div><label>Keywords (Noun-Domain-V1-V2) *</label><input id="fKw" placeholder="Image-Design-Edit-Draw" required /></div>
+      <div><label>URL (Optional)</label><input type="url" id="fUrl" placeholder="https://..." /></div>
+      <div class="flex"><button type="submit" class="pri">Save</button><button type="button" onclick="closeForm()">Cancel</button></div>
+    </form>
+  </div>
+
+  <div class="panel search-grid">
+    <div><label>Full-Text Search (FTS5)</label><input id="qFt" placeholder="Search name, noun, domain, verb, URL..." oninput="render()" /></div>
+    <div><label>Platform</label><select id="qPlat" onchange="render()"></select></div>
+    <div><label>Type</label><select id="qType" onchange="render()"></select></div>
+    <div><label>Category</label><select id="qCat" onchange="render()"></select></div>
+    <div><label>Keyword Slot</label><input id="qKw" placeholder="e.g. Research" oninput="render()" /></div>
+    <button onclick="clearFilters()">Clear</button>
+  </div>
+
+  <div class="tbl-box">
+    <table>
+      <thead><tr id="tHead"></tr></thead>
+      <tbody id="tBody"></tbody>
+    </table>
+  </div>
+
+  <div class="flex foot"><span id="stat">Loading SQLite3...</span><span>Click "Link CSV File" to auto-load and auto-save every Create, Update, and Delete directly to disk.</span></div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const STORE = 'sqlite_app_dir_csv_cache';
+const CDN = 'https://cdn.jsdelivr.net/npm/sql.js-fts5@1.4.0/dist/';
+const PLATS = { W:'Windows', A:'Android', I:'iOS', M:'macOS', L:'Linux' };
+const TYPES = { N:'Native', P:'Portable', S:'Self-Hosted', O:'Web-Online', C:'Cloud-Synced', L:'Local-First' };
+const CATS  = { CI:'Capture/Ingest', MC:'Modify/Compute', OD:'Organize/Discover', CT:'Connect/Transact', SS:'System/Security' };
+const COLS  = [['AppName','App Name'],['Platform','Platform'],['Type','Type'],['Category','Category'],['Keywords','Keywords (Noun·Domain·V1·V2)'],['URL','URL']];
+const SLOT_COLORS = ['#38bdf8','#a78bfa','#34d399','#fbbf24'];
+
+const SEED = `AppName,Platform,Type,Category,Keywords,URL
+BentoPDF,W-A-I-M-L,L,MC,PDF-Documents-Edit-Merge,https://bentopdf.com
+Photopea,W-A-I-M-L,L,MC,Image-Design-Edit-Draw,https://photopea.com
+Google Scholar,W-A-I-M-L,O,OD,Paper-Research-Search-Filter,https://google.com`;
+
+let db, csvHandle = null, sort = { col: 'AppName', asc: true };
+
+const fillSelect = (id, map, allLabel) => {
+  $(id).innerHTML = (allLabel ? `<option value="">${allLabel}</option>` : '') +
+    Object.entries(map).map(([k,v]) => `<option value="${k}">${k} - ${v}</option>`).join('');
+};
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const clean = s => s.replace(/[^a-zA-Z0-9\s-]/g, '').trim();
+
+function query(sql, params = []) {
+  const stmt = db.prepare(sql);
+  stmt.bind(params);
+  const out = [];
+  while (stmt.step()) out.push(stmt.getAsObject());
+  stmt.free();
+  return out;
+}
+
+function buildCSVText() {
+  const rows = query("SELECT AppName,Platform,Type,Category,Keywords,URL FROM apps ORDER BY AppName COLLATE NOCASE");
+  return "AppName,Platform,Type,Category,Keywords,URL\n" + rows.map(r => Object.values(r).join(',')).join('\n');
+}
+
+async function syncToDiskAndCache() {
+  const csvText = buildCSVText();
+  localStorage.setItem(STORE, csvText);
+  if (csvHandle) {
+    try {
+      const writable = await csvHandle.createWritable();
+      await writable.write(csvText);
+      await writable.close();
+      $('stat').textContent = `Auto-saved to ${csvHandle.name} (${new Date().toLocaleTimeString()})`;
+    } catch (err) {
+      $('stat').textContent = `Disk permission expired — click "Link CSV File" to reconnect.`;
+    }
+  }
+}
+
+async function linkCSV() {
+  if (!window.showOpenFilePicker) {
+    alert('Your browser does not support direct File System Access. Please use Chrome, Edge, or Brave.');
+    return;
+  }
+  try {
+    const openExisting = confirm('Click OK to OPEN & AUTO-LOAD an existing .csv file.\nClick Cancel to CREATE a new linked .csv file.');
+    if (openExisting) {
+      [csvHandle] = await window.showOpenFilePicker({
+        types: [{ description: 'CSV File', accept: { 'text/csv': ['.csv'] } }]
+      });
+      await reloadLinkedCSV(true);
+    } else {
+      csvHandle = await window.showSaveFilePicker({
+        suggestedName: 'app-directory.csv',
+        types: [{ description: 'CSV File', accept: { 'text/csv': ['.csv'] } }]
+      });
+      await syncToDiskAndCache();
+    }
+    $('csvBadge').textContent = `Linked: ${csvHandle.name}`;
+    $('csvBadge').classList.add('linked');
+    $('btnReload').style.display = 'inline-block';
+  } catch (e) {
+    if (e.name !== 'AbortError') $('stat').textContent = 'CSV linking cancelled.';
+  }
+}
+
+async function reloadLinkedCSV(replaceAll = true) {
+  if (!csvHandle) return;
+  const file = await csvHandle.getFile();
+  const text = await file.text();
+  if (replaceAll) {
+    db.run("DELETE FROM apps;");
+  }
+  if (text.trim()) {
+    await ingestCSV(text, false);
+  }
+  localStorage.setItem(STORE, buildCSVText());
+  render();
+  $('stat').textContent = `Auto-loaded ${file.name} (${new Date().toLocaleTimeString()})`;
+}
+
+function initSchema() {
+  db.run(`
+    CREATE TABLE apps(id INTEGER PRIMARY KEY, AppName TEXT UNIQUE, Platform TEXT, Type TEXT, Category TEXT, Keywords TEXT, URL TEXT);
+    CREATE VIRTUAL TABLE apps_fts USING fts5(AppName, Platform, Type, Category, Keywords, URL, content='apps', content_rowid='id');
+    CREATE TRIGGER t_ins AFTER INSERT ON apps BEGIN INSERT INTO apps_fts(rowid,AppName,Platform,Type,Category,Keywords,URL) VALUES(new.id,new.AppName,new.Platform,new.Type,new.Category,new.Keywords,new.URL); END;
+    CREATE TRIGGER t_del AFTER DELETE ON apps BEGIN INSERT INTO apps_fts(apps_fts,rowid,AppName,Platform,Type,Category,Keywords,URL) VALUES('delete',old.id,old.AppName,old.Platform,old.Type,old.Category,old.Keywords,old.URL); END;
+    CREATE TRIGGER t_upd AFTER UPDATE ON apps BEGIN
+      INSERT INTO apps_fts(apps_fts,rowid,AppName,Platform,Type,Category,Keywords,URL) VALUES('delete',old.id,old.AppName,old.Platform,old.Type,old.Category,old.Keywords,old.URL);
+      INSERT INTO apps_fts(rowid,AppName,Platform,Type,Category,Keywords,URL) VALUES(new.id,new.AppName,new.Platform,new.Type,new.Category,new.Keywords,new.URL);
+    END;
+  `);
+}
+
+async function ingestCSV(txt, writeBack = true) {
+  const stmt = db.prepare(`
+    INSERT INTO apps(AppName,Platform,Type,Category,Keywords,URL) VALUES(?,?,?,?,?,?)
+    ON CONFLICT(AppName) DO UPDATE SET
+      Platform=excluded.Platform, Type=excluded.Type, Category=excluded.Category, Keywords=excluded.Keywords, URL=excluded.URL
+  `);
+  db.run("BEGIN");
+  txt.trim().split(/\r?\n/).forEach((line, i) => {
+    if (!i && line.toLowerCase().startsWith('appname,')) return;
+    const p = line.split(',').map(s => s.trim());
+    if (p.length >= 5 && p[0]) stmt.run([p[0], p[1], p[2], p[3], p[4], p[5] || '']);
+  });
+  db.run("COMMIT");
+  stmt.free();
+  if (writeBack) await syncToDiskAndCache();
+}
+
+function render() {
+  const ft = clean($('qFt').value).split(/[\s-]+/).filter(Boolean).map(t => t + '*').join(' ');
+  const where = [], args = [];
+  let sql = "SELECT a.* FROM apps a";
+
+  if (ft) { sql += " JOIN apps_fts f ON a.id=f.rowid"; where.push("apps_fts MATCH ?"); args.push(ft); }
+  if ($('qPlat').value) { where.push("('-'||a.Platform||'-') LIKE ?"); args.push(`%-${$('qPlat').value}-%`); }
+  if ($('qType').value) { where.push("a.Type=?"); args.push($('qType').value); }
+  if ($('qCat').value)  { where.push("a.Category=?"); args.push($('qCat').value); }
+  if ($('qKw').value.trim()) { where.push("a.Keywords LIKE ?"); args.push(`%${$('qKw').value.trim()}%`); }
+  if (where.length) sql += " WHERE " + where.join(" AND ");
+  sql += ` ORDER BY a.${sort.col} COLLATE NOCASE ${sort.asc ? 'ASC' : 'DESC'}`;
+
+  const rows = query(sql, args);
+  $('cnt').textContent = `${rows.length} app${rows.length === 1 ? '' : 's'}`;
+  $('tBody').innerHTML = rows.length ? rows.map(r => {
+    const isWeb = 'OCL'.includes(r.Type);
+    const cls = `link ${isWeb ? 'web' : ''}`;
+    const nameHtml = r.URL ? `<a href="${esc(r.URL)}" target="_blank" class="${cls}"><strong>${esc(r.AppName)}${isWeb ? ' ↗' : ''}</strong></a>` : `<strong>${esc(r.AppName)}</strong>`;
+        const urlHtml = r.URL ? `<a href="${esc(r.URL)}" target="_blank" title="${esc(r.URL)}" class="${cls}" style="font-size:.82rem">${esc(r.URL.replace(/^https?:\/\//,''))}</a>` : `<span style="color:var(--mut)">—</span>`;
+    const kws = r.Keywords.split('-').map((k, i) => `<span class="pill kw" style="--c:${SLOT_COLORS[i]||'#38bdf8'}" onclick="$('qKw').value='${esc(k)}';render()">${esc(k)}</span>`).join('');
+    return `<tr>
+      <td>${nameHtml}</td>
+      <td><span class="pill">${esc(r.Platform)}</span></td>
+      <td><span class="pill" title="${TYPES[r.Type]||''}">${esc(r.Type)}</span></td>
+      <td><span class="pill" title="${CATS[r.Category]||''}">${esc(r.Category)}</span></td>
+      <td>${kws}</td>
+      <td class="url-cell">${urlHtml}</td>
+      <td class="act"><button onclick="editApp(${r.id})">Edit</button><button class="err" onclick="delApp(${r.id})">Del</button></td>
+    </tr>`;
+  }).join('') : `<tr><td colspan="7" style="text-align:center;color:var(--mut);padding:20px">No matching apps found.</td></tr>`;
+}
+
+function openForm(r = null) {
+  $('crudBox').style.display = 'block';
+  $('editId').value = r ? r.id : '';
+  $('fName').value = r ? r.AppName : '';
+  $('fPlat').value = r ? r.Platform : '';
+  $('fType').value = r ? r.Type : 'N';
+  $('fCat').value = r ? r.Category : 'CI';
+  $('fKw').value = r ? r.Keywords : '';
+  $('fUrl').value = r ? (r.URL || '') : '';
+  $('fName').focus();
+}
+
+const closeForm = () => { $('appForm').reset(); $('editId').value = ''; $('crudBox').style.display = 'none'; };
+
+async function saveApp(e) {
+  e.preventDefault();
+  const id = $('editId').value;
+  const vals = [clean($('fName').value), clean($('fPlat').value).toUpperCase(), $('fType').value, $('fCat').value, clean($('fKw').value).replace(/\s+/g,'-'), $('fUrl').value.trim()];
+  if (id) db.run("UPDATE apps SET AppName=?,Platform=?,Type=?,Category=?,Keywords=?,URL=? WHERE id=?", [...vals, id]);
+  else db.run("INSERT INTO apps(AppName,Platform,Type,Category,Keywords,URL) VALUES(?,?,?,?,?,?) ON CONFLICT(AppName) DO UPDATE SET Platform=excluded.Platform,Type=excluded.Type,Category=excluded.Category,Keywords=excluded.Keywords,URL=excluded.URL", vals);
+  await syncToDiskAndCache(); closeForm(); render();
+  if (!csvHandle) $('stat').textContent = `${id ? 'Updated' : 'Saved'} "${vals[0]}" (Session Cache).`;
+}
+
+const editApp = id => { const r = query("SELECT * FROM apps WHERE id=?", [id])[0]; if (r) openForm(r); };
+const delApp = async id => {
+  if (!confirm('Delete this app?')) return;
+  db.run("DELETE FROM apps WHERE id=?", [id]);
+  await syncToDiskAndCache();
+  render();
+  if (!csvHandle) $('stat').textContent = 'Deleted from session cache.';
+};
+const clearFilters = () => { ['qFt','qPlat','qType','qCat','qKw'].forEach(id => $(id).value = ''); render(); };
+
+function mergeCSVFile(e) {
+  const f = e.target.files[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = async ev => {
+    await ingestCSV(ev.target.result, true);
+    render();
+    if (!csvHandle) $('stat').textContent = `Merged ${f.name} into session cache.`;
+  };
+  r.readAsText(f); e.target.value = '';
+}
+
+function downloadCSV() {
+  const csv = buildCSVText();
+  const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([csv], {type:'text/csv'})), download: 'app-directory.csv' });
+  a.click(); URL.revokeObjectURL(a.href);
+}
+
+async function resetDB() {
+  if (!confirm('Reset to 3 seed apps?')) return;
+  db.run("DELETE FROM apps;");
+  await ingestCSV(SEED, true);
+  clearFilters();
+  render();
+}
+
+(async () => {
+  fillSelect('fType', TYPES); fillSelect('fCat', CATS);
+  fillSelect('qPlat', PLATS, 'All Platforms'); fillSelect('qType', TYPES, 'All Types'); fillSelect('qCat', CATS, 'All Categories');
+  $('tHead').innerHTML = COLS.map(([c,t]) => `<th onclick="sort={col:'${c}',asc:sort.col==='${c}'?!sort.asc:true};render()">${t} ↕</th>`).join('') + `<th style="text-align:right">Actions</th>`;
+
+  const SQL = await initSqlJs({ locateFile: f => CDN + f });
+  db = new SQL.Database();
+  initSchema();
+
+  const cachedCSV = localStorage.getItem(STORE);
+  if (cachedCSV) {
+    await ingestCSV(cachedCSV, false);
+    $('stat').textContent = 'Loaded last session CSV. Click "Link CSV File" to sync directly with disk.';
+  } else {
+    await ingestCSV(SEED, false);
+    $('stat').textContent = 'Ready. Click "Link CSV File" to load and auto-save to your .csv file.';
+  }
+  render();
+})();
+</script>
+</body>
+</html>
